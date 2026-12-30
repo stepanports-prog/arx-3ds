@@ -1,0 +1,2 @@
+# Keep every file byte for byte: the builder checks SHA256 of the port files.
+* -text

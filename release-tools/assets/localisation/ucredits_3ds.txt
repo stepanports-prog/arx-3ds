@@ -1,0 +1,8 @@
+~NINTENDO 3DS PORT
+
+Stepan Orlov (2026)
+
+Support the port: boosty.to/stepan_ports
+
+Unofficial port of Arx Libertatis (GPLv3).
+Game data not included.

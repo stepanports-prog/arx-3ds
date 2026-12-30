@@ -1,0 +1,69 @@
+; Vertex shader of the vertices the engine projects itself (TexturedVertex, read in place from its vertex buffers).
+;
+; In: v0 = (x, y, z, w): window pixels (or logical UI units) times w, the engine's depth 0..1 times w, and w (the view
+; depth; 1 for flat 2D); v1 = colour, bytes 0..255 (not normalized by the vertex loader); v2 = texture coordinates.
+;
+; map = (ax, bx, ay, by) of the batch's target screen: X = x * ax + w * bx, Y = y * ay + w * by is the clip space of
+; that screen (x right, y up), the viewport and the logical UI size folded in by the CPU.
+; depth = (Q - 1, Q * n + e, e, p): z_clip = (Q - 1) * w - (Q * n + e) for the vertices of a perspective projection
+; (p = 1 and w != 1), z - w - e for the others (flat 2D, the depth clear quad). The first form rebuilds z from w alone:
+; the float32 difference z - w of the engine's own projection would carry its rounding into the W-buffer
+; (decisions/0014-w-buffer-fog.md). e is the depth offset (ctrDepthOffset). The two forms are selected by multiplying
+; with a 0/1 mask, so the one taken is exact.
+; The render targets are rotated: the position is (Y, -X, z_clip, w), as Mtx_OrthoTilt.
+;
+; Stereo 3D of the top screen (decisions/0010-stereo-3d.md): the eye shift is added to y, because the
+; render targets are rotated (y = -screen x):
+;   y += (stereo.x + stereo.y * w) * (w != 1)
+; Vertices with w = 1 exactly are flat 2D (title, subtitles, loading screen) and stay at the screen plane.
+.fvec map
+.fvec depth
+.fvec stereo
+.constf consts(1.0, 0.0, 0.00392156862, 0.0)
+.alias rgba8_to_float consts.zzzz
+
+.out outpos position
+.out outclr color
+.out outtc0 texcoord0
+
+.alias inpos v0
+.alias inclr v1
+.alias intc v2
+
+.entry main
+.proc main
+	mov r0, inpos
+	; r2.x = 1 for perspective vertices, 0 for flat ones (w == 1)
+	mov r3, consts
+	sge r2.x, r0.w, r3.x
+	sge r2.y, r3.x, r0.w
+	mul r2.x, r2.x, r2.y
+	add r2.x, r3.x, -r2.x
+	; clip space of the screen: r1.x = X, r1.y = Y
+	mul r1.x, map.x, r0.x
+	mad r1.x, r0.w, map.y, r1.x
+	mul r1.y, map.z, r0.y
+	mad r1.y, r0.w, map.w, r1.y
+	; depth: r1.z = z - w - e (flat), r1.w = (Q - 1) * w - (Q * n + e) (perspective)
+	add r1.z, r0.z, -r0.w
+	add r1.z, -depth.z, r1.z
+	mul r1.w, depth.x, r0.w
+	add r1.w, -depth.y, r1.w
+	; r2.z = 1 for the perspective form, r2.w = 1 - r2.z
+	mul r2.z, depth.w, r2.x
+	add r2.w, r3.x, -r2.z
+	mul r1.z, r1.z, r2.w
+	mad r4.z, r1.w, r2.z, r1.z
+	; screen tilt
+	mov r4.x, r1.y
+	mov r4.y, -r1.x
+	mov r4.w, r0.w
+	; Exact camera translation also for vertices behind the eye (GPU clipping is affine).
+	mov r1.x, stereo.x
+	mad r1.x, r0.w, stereo.y, r1.x
+	mad r4.y, r1.x, r2.x, r4.y
+	mov outpos, r4
+	mul outclr, rgba8_to_float, inclr
+	mov outtc0, intc
+	end
+.end

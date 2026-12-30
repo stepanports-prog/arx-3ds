@@ -1,0 +1,4854 @@
+{
+ "version": 3,
+ "min_engine": "0.3.73",
+ "retired": [
+  "game/graph/obj3d/interactive/items/provisions/notes_book/notes_book.ftl",
+  "game/graph/obj3d/interactive/items/tools/portable_apparatus/portable_apparatus.ftl",
+  "graph/obj3d/interactive/fix_inter/chest_metal/chest_metal.asl",
+  "graph/obj3d/interactive/fix_inter/dissident_lock/dissident_lock.asl",
+  "graph/obj3d/interactive/fix_inter/door_dwarves/door_dwarves.asl",
+  "graph/obj3d/interactive/fix_inter/door_metal_double/door_metal_double.asl",
+  "graph/obj3d/interactive/fix_inter/door_palace_rooms/door_palace_rooms.asl",
+  "graph/obj3d/interactive/fix_inter/lever/lever.asl",
+  "graph/obj3d/interactive/fix_inter/light_door/light_door.asl",
+  "graph/obj3d/interactive/fix_inter/lock/lock.asl",
+  "graph/obj3d/interactive/fix_inter/metal_door/metal_door.asl",
+  "graph/obj3d/interactive/fix_inter/metal_double_door/metal_double_door.asl",
+  "graph/obj3d/interactive/fix_inter/porticullis/porticullis.asl",
+  "graph/obj3d/interactive/fix_inter/porticullis/porticullis_0028/porticullis.asl",
+  "graph/obj3d/interactive/fix_inter/pressurepad_gob/pressurepad_gob.asl",
+  "graph/obj3d/interactive/fix_inter/sarcophage/sarcophage.asl",
+  "graph/obj3d/interactive/fix_inter/water_bassin/water_bassin.asl",
+  "graph/obj3d/interactive/fix_inter/water_bassin_dissident/water_bassin_dissident.asl",
+  "graph/obj3d/interactive/fix_inter/water_chinka_bedroom/water_chinka_bedroom.asl",
+  "graph/obj3d/interactive/fix_inter/water_lavabo/water_lavabo.asl",
+  "graph/obj3d/interactive/fix_inter/water_lavabo_poisoned/water_lavabo_poisoned.asl",
+  "graph/obj3d/interactive/fix_inter/watering_place/watering_place.asl",
+  "graph/obj3d/interactive/fix_inter/watering_place_poisoned/watering_place_poisoned.asl",
+  "graph/obj3d/interactive/items/magic/rune_aam/rune_aam.asl",
+  "graph/obj3d/interactive/items/magic/rune_aam/rune_aam_0007/rune_aam.asl",
+  "graph/obj3d/interactive/items/magic/rune_aam/rune_aam_0008/rune_aam.asl",
+  "graph/obj3d/interactive/items/movable/l2_gobel_chair_02/l2_gobel_chair_02_0004/l2_gobel_chair_02.asl",
+  "graph/obj3d/interactive/items/movable/plate_clean/plate_clean_0020/plate_clean.asl",
+  "graph/obj3d/interactive/items/provisions/bone/bone_0058/bone.asl",
+  "graph/obj3d/interactive/items/provisions/bottle_water/bottle_water.asl",
+  "graph/obj3d/interactive/items/provisions/fishing_pole/fishing_pole.asl",
+  "graph/obj3d/interactive/items/provisions/notes_book/notes_book.asl",
+  "graph/obj3d/interactive/items/provisions/notes_book/notes_book[icon].bmp",
+  "graph/obj3d/interactive/items/quest_item/puzzle_orb_crypt/puzzle_orb_crypt.asl",
+  "graph/obj3d/interactive/items/tools/portable_apparatus/portable_apparatus.asl",
+  "graph/obj3d/interactive/items/weapons/arrows/arrows.asl",
+  "graph/obj3d/interactive/items/weapons/bow/bow.asl",
+  "graph/obj3d/interactive/items/weapons/short_sword/short_sword.asl",
+  "graph/obj3d/interactive/npc/goblin_base/goblin_base_0017/goblin_base.asl",
+  "graph/obj3d/interactive/npc/goblin_base/goblin_base_0027/goblin_base.asl",
+  "graph/obj3d/interactive/npc/human_base/human_base_0016/human_base.asl",
+  "graph/obj3d/interactive/npc/human_base/human_base_0028/human_base.asl",
+  "graph/obj3d/interactive/npc/human_base/human_base_0035/human_base.asl",
+  "graph/obj3d/interactive/npc/human_base/human_base_0063/human_base.asl",
+  "graph/obj3d/interactive/npc/human_base/human_base_0182/human_base.asl",
+  "graph/obj3d/interactive/npc/ratman_base/ratman_base.asl",
+  "graph/obj3d/interactive/npc/ratman_base/ratman_base_0024/ratman_base.asl",
+  "graph/obj3d/interactive/npc/troll_base/troll_base_0004/troll_base.asl",
+  "graph/obj3d/interactive/npc/troll_base/troll_base_0005/troll_base.asl",
+  "graph/obj3d/interactive/system/marker/marker_0831/marker.asl"
+ ],
+ "files": [
+  {
+   "target": "graph/interface/icons/spell_beacon.bmp",
+   "kind": "new",
+   "sha256": "ce75951a549b974e31e90db566953dafed607f8e6e26fb76947f48cc3f6a7f85"
+  },
+  {
+   "target": "graph/interface/misc/qr_boosty.png",
+   "kind": "new",
+   "sha256": "2723276349053d82ef99e72e23c690e812d2156d8cd55b295f7bad9ac27784d4"
+  },
+  {
+   "target": "localisation/ucredits_3ds.txt",
+   "kind": "new",
+   "sha256": "425c65e27989db70dea002a79cca4a9a128e3fa382313b985baf1fce6cafe35b"
+  },
+  {
+   "target": "localisation/xtext_default_900_3ds.ini",
+   "kind": "new",
+   "sha256": "daf84ac4b78eeadb43ecb019a9637bd0782c89b46a895a20117f06628a3d3fa1"
+  },
+  {
+   "target": "localisation/xtext_english_900_3ds.ini",
+   "kind": "new",
+   "sha256": "4078fb506e36b6c32d1f5f8311ccf20e85b4ccb21f5617870922575282928674"
+  },
+  {
+   "target": "localisation/xtext_russian_900_3ds.ini",
+   "kind": "new",
+   "sha256": "cc7ee8bb7d9c79f2748383689837cfb4ba723c67fba46624658c092ff5e6b94b"
+  },
+  {
+   "target": "port/game/graph/obj3d/interactive/items/provisions/notes_book/notes_book.ftl",
+   "kind": "copy",
+   "source": "game/graph/obj3d/interactive/items/quest_item/book/book.ftl",
+   "sha256": "671b965d0a41dddd2739617ac7de9e2c08ccf513d9bea8da995dace18be051e7"
+  },
+  {
+   "target": "port/game/graph/obj3d/interactive/items/tools/portable_apparatus/portable_apparatus.ftl",
+   "kind": "copy",
+   "source": "game/graph/obj3d/interactive/fix_inter/apparatus/apparatus.ftl",
+   "sha256": "870370c4e901cd703eee96adc469d7991a5d3390852fd7cc86d003bbb907bb0c"
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/chest_metal/chest_metal.asl",
+   "kind": "patch",
+   "sha256": "7fdd4d0e645106437d77d49fc2302ebb3c7acb34a31f0e63704043717668f276",
+   "ops": [
+    [
+     0,
+     0,
+     4058
+    ],
+    [
+     0,
+     3634,
+     13
+    ],
+    [
+     0,
+     1983,
+     10
+    ],
+    [
+     0,
+     4059,
+     15
+    ],
+    [
+     0,
+     164,
+     11
+    ],
+    [
+     1,
+     2817,
+     9
+    ],
+    [
+     0,
+     4072,
+     1070
+    ],
+    "\r\n\r\n// Arx Libertatis 3DS port: overrides th",
+    [
+     0,
+     23,
+     10
+    ],
+    "rom data.pak (ADR 0023).",
+    [
+     1,
+     4997,
+     8
+    ],
+    [
+     0,
+     3214,
+     8
+    ],
+    " gives XP only",
+    [
+     1,
+     7989,
+     15
+    ],
+    "successful pick of this object\r\n// (relocking with the key and picking again gave the XP again).\r\n\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/chest_metal/chest_metal.asl",
+     "sha256": "076350be46566bcd27f0fff418a5d0bfc29ca2a8df90e77770441f45da39da0c"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0028/human_base.asl",
+     "sha256": "40659e8207167e7e213719c49fe01bb1a212ea5e5ada08d0d4d9906fb21a4007"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/dissident_lock/dissident_lock.asl",
+   "kind": "patch",
+   "sha256": "aab91051b129998d36b7049a982737e1e5464896375b47e651e4a4127348fb75",
+   "ops": [
+    [
+     0,
+     0,
+     1542
+    ],
+    [
+     0,
+     1118,
+     13
+    ],
+    [
+     1,
+     2712,
+     9
+    ],
+    [
+     0,
+     1542,
+     16
+    ],
+    [
+     0,
+     144,
+     11
+    ],
+    [
+     1,
+     2817,
+     9
+    ],
+    [
+     0,
+     1556,
+     463
+    ],
+    "\r\n\r\n// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0023).",
+    [
+     1,
+     4997,
+     8
+    ],
+    [
+     0,
+     698,
+     8
+    ],
+    " gives XP only",
+    [
+     1,
+     7989,
+     15
+    ],
+    "successful pick of this object\r\n// (relocking with the key and picking again gave the XP again).\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/dissident_lock/dissident_lock.asl",
+     "sha256": "672ce7372a643a6b1a870e38c10a44853d5effa1006a008a0f9949a13cb07053"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0028/human_base.asl",
+     "sha256": "40659e8207167e7e213719c49fe01bb1a212ea5e5ada08d0d4d9906fb21a4007"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/door_dwarves/door_dwarves.asl",
+   "kind": "patch",
+   "sha256": "0039bb0c780bcb445ce019e4380485996450eace61f63e86b0412a62b161ee0c",
+   "ops": [
+    [
+     0,
+     0,
+     2538
+    ],
+    [
+     0,
+     2114,
+     13
+    ],
+    [
+     1,
+     2712,
+     9
+    ],
+    [
+     0,
+     2538,
+     16
+    ],
+    [
+     0,
+     150,
+     11
+    ],
+    [
+     1,
+     2817,
+     9
+    ],
+    [
+     0,
+     2552,
+     1262
+    ],
+    "\r\n\r\n// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0023).",
+    [
+     1,
+     4997,
+     8
+    ],
+    [
+     0,
+     1694,
+     8
+    ],
+    " gives XP only",
+    [
+     1,
+     7989,
+     15
+    ],
+    "successful pick of this object\r\n// (relocking with the key and picking again gave the XP again).\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/door_dwarves/door_dwarves.asl",
+     "sha256": "b5f8004093bde1f631fd5b902d9badb21a823b9074453060dc5cdbfcb9c1df8a"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0028/human_base.asl",
+     "sha256": "40659e8207167e7e213719c49fe01bb1a212ea5e5ada08d0d4d9906fb21a4007"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/door_metal_double/door_metal_double.asl",
+   "kind": "patch",
+   "sha256": "2218e3a9fd84ba0eefaff9a4e65bbd15f3d32ce9275e86dae9c4de9f87154237",
+   "ops": [
+    [
+     0,
+     0,
+     1825
+    ],
+    [
+     0,
+     1401,
+     13
+    ],
+    [
+     1,
+     2712,
+     9
+    ],
+    [
+     0,
+     1825,
+     16
+    ],
+    [
+     0,
+     128,
+     11
+    ],
+    [
+     1,
+     2817,
+     9
+    ],
+    [
+     0,
+     1839,
+     635
+    ],
+    "// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0023).",
+    [
+     1,
+     4997,
+     8
+    ],
+    [
+     0,
+     981,
+     8
+    ],
+    " gives XP only",
+    [
+     1,
+     7989,
+     15
+    ],
+    "successful pick of this object\r\n// (relocking with the key and picking again gave the XP again).\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/door_metal_double/door_metal_double.asl",
+     "sha256": "af5c2252d20014994274551eea97ba0d5037f577dfb0203b88a8a004095f4f5c"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0028/human_base.asl",
+     "sha256": "40659e8207167e7e213719c49fe01bb1a212ea5e5ada08d0d4d9906fb21a4007"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/door_palace_rooms/door_palace_rooms.asl",
+   "kind": "patch",
+   "sha256": "a8126cae80b1b1da4d3ebaeab5013b45db99086cc9d0f6946f285a9740115c63",
+   "ops": [
+    [
+     0,
+     0,
+     1827
+    ],
+    [
+     0,
+     1403,
+     13
+    ],
+    [
+     1,
+     2712,
+     9
+    ],
+    [
+     0,
+     1827,
+     16
+    ],
+    [
+     0,
+     179,
+     11
+    ],
+    [
+     1,
+     2817,
+     9
+    ],
+    [
+     0,
+     1841,
+     635
+    ],
+    "// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0023).",
+    [
+     1,
+     4997,
+     8
+    ],
+    [
+     0,
+     983,
+     8
+    ],
+    " gives XP only",
+    [
+     1,
+     7989,
+     15
+    ],
+    "successful pick of this object\r\n// (relocking with the key and picking again gave the XP again).\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/door_palace_rooms/door_palace_rooms.asl",
+     "sha256": "83c9dded3a17b45a3e34119a3f52535701c495778de479c98e547ecfbb575d26"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0028/human_base.asl",
+     "sha256": "40659e8207167e7e213719c49fe01bb1a212ea5e5ada08d0d4d9906fb21a4007"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/lever/lever.asl",
+   "kind": "patch",
+   "sha256": "621f6d7b80bedf4f28ab1ca6fa07243e9e0c111bf1f2ea9a856e83804a47843b",
+   "ops": [
+    [
+     0,
+     0,
+     2091
+    ],
+    [
+     0,
+     1667,
+     13
+    ],
+    [
+     0,
+     359,
+     10
+    ],
+    [
+     0,
+     2092,
+     15
+    ],
+    [
+     0,
+     241,
+     11
+    ],
+    [
+     1,
+     2817,
+     9
+    ],
+    [
+     0,
+     2105,
+     521
+    ],
+    "\r\n\r\n// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0023).",
+    [
+     1,
+     4997,
+     8
+    ],
+    [
+     0,
+     224,
+     8
+    ],
+    " gives XP only",
+    [
+     1,
+     7989,
+     15
+    ],
+    "successful pick of this object\r\n// (relocking with the key and picking again gave the XP again).\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/lever/lever.asl",
+     "sha256": "d28a2dd8e57f3badfc065e7a7250d039ca45d0eff0c9b6381e1bfd483794ef06"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0028/human_base.asl",
+     "sha256": "40659e8207167e7e213719c49fe01bb1a212ea5e5ada08d0d4d9906fb21a4007"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/light_door/light_door.asl",
+   "kind": "patch",
+   "sha256": "653782162d26d6e3c398ae988735d44174a95f659559eadbce657505fd29415a",
+   "ops": [
+    [
+     0,
+     0,
+     7265
+    ],
+    [
+     0,
+     6841,
+     13
+    ],
+    [
+     1,
+     2712,
+     9
+    ],
+    [
+     0,
+     7265,
+     16
+    ],
+    [
+     0,
+     568,
+     11
+    ],
+    [
+     1,
+     2817,
+     9
+    ],
+    [
+     0,
+     7279,
+     1787
+    ],
+    "\r\n\r\n// Arx Libertatis 3DS port: overrides th",
+    [
+     0,
+     23,
+     10
+    ],
+    "rom data.pak (ADR 0023).",
+    [
+     1,
+     4997,
+     8
+    ],
+    [
+     0,
+     6421,
+     8
+    ],
+    " gives XP only",
+    [
+     1,
+     7989,
+     15
+    ],
+    "successful pick of this object\r\n// (relocking with the key and picking again gave the XP again).\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/light_door/light_door.asl",
+     "sha256": "6187031fee4aef98fb9404c4ea30717cecac1e37df2802744e7a86624f5c97af"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0028/human_base.asl",
+     "sha256": "40659e8207167e7e213719c49fe01bb1a212ea5e5ada08d0d4d9906fb21a4007"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/lock/lock.asl",
+   "kind": "patch",
+   "sha256": "83a7eec2065461dfbd062f033f7d7ce9a9e93d950c8b413cb64204fd322decc5",
+   "ops": [
+    [
+     0,
+     0,
+     1567
+    ],
+    [
+     0,
+     1143,
+     13
+    ],
+    [
+     1,
+     2712,
+     9
+    ],
+    [
+     0,
+     1567,
+     16
+    ],
+    [
+     0,
+     150,
+     11
+    ],
+    [
+     1,
+     2817,
+     9
+    ],
+    [
+     0,
+     1581,
+     948
+    ],
+    "\r\n\r\n// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0023).",
+    [
+     1,
+     4997,
+     8
+    ],
+    [
+     0,
+     723,
+     8
+    ],
+    " gives XP only",
+    [
+     1,
+     7989,
+     15
+    ],
+    "successful pick of this object\r\n// (relocking with the key and picking again gave the XP again).\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/lock/lock.asl",
+     "sha256": "28b35bb75187ba452b3cde5abb7efde9456cc67f478dba656d970ac8d3f93cc3"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0028/human_base.asl",
+     "sha256": "40659e8207167e7e213719c49fe01bb1a212ea5e5ada08d0d4d9906fb21a4007"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/metal_door/metal_door.asl",
+   "kind": "patch",
+   "sha256": "aefda33a8f0a71516383425e70a02a65a690fabf7053482464f92c923441f4b0",
+   "ops": [
+    [
+     0,
+     0,
+     1827
+    ],
+    [
+     0,
+     1403,
+     13
+    ],
+    [
+     1,
+     2712,
+     9
+    ],
+    [
+     0,
+     1827,
+     16
+    ],
+    [
+     0,
+     128,
+     11
+    ],
+    [
+     1,
+     2817,
+     9
+    ],
+    [
+     0,
+     1841,
+     634
+    ],
+    "// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0023).",
+    [
+     1,
+     4997,
+     8
+    ],
+    [
+     0,
+     983,
+     8
+    ],
+    " gives XP only",
+    [
+     1,
+     7989,
+     15
+    ],
+    "successful pick of this object\r\n// (relocking with the key and picking again gave the XP again).\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/metal_door/metal_door.asl",
+     "sha256": "6b1bbbde28ac5f54fa0cbcb99288147d77f091119c084ace947696321710e551"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0028/human_base.asl",
+     "sha256": "40659e8207167e7e213719c49fe01bb1a212ea5e5ada08d0d4d9906fb21a4007"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/metal_double_door/metal_double_door.asl",
+   "kind": "patch",
+   "sha256": "5e776f943ea189d64b69cd131f6344758212c79e9c99ac277aa83d2097c34a11",
+   "ops": [
+    [
+     0,
+     0,
+     1838
+    ],
+    [
+     0,
+     1414,
+     13
+    ],
+    [
+     1,
+     2712,
+     9
+    ],
+    [
+     0,
+     1838,
+     16
+    ],
+    [
+     0,
+     142,
+     11
+    ],
+    [
+     1,
+     2817,
+     9
+    ],
+    [
+     0,
+     1852,
+     634
+    ],
+    "// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0023).",
+    [
+     1,
+     4997,
+     8
+    ],
+    [
+     0,
+     994,
+     8
+    ],
+    " gives XP only",
+    [
+     1,
+     7989,
+     15
+    ],
+    "successful pick of this object\r\n// (relocking with the key and picking again gave the XP again).\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/metal_double_door/metal_double_door.asl",
+     "sha256": "dfeb5818b985adbd3ede92351b964547859fbd78326c0d0059381a00bd388274"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0028/human_base.asl",
+     "sha256": "40659e8207167e7e213719c49fe01bb1a212ea5e5ada08d0d4d9906fb21a4007"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/porticullis/porticullis.asl",
+   "kind": "patch",
+   "sha256": "318ab08830168ef71439668b54f4564a385b6951843ee48413038c5a2c034fff",
+   "ops": [
+    [
+     0,
+     0,
+     5364
+    ],
+    [
+     0,
+     4940,
+     13
+    ],
+    [
+     1,
+     2712,
+     9
+    ],
+    [
+     0,
+     5364,
+     16
+    ],
+    [
+     0,
+     218,
+     11
+    ],
+    [
+     1,
+     2817,
+     9
+    ],
+    [
+     0,
+     5378,
+     736
+    ],
+    "\r\n\r\n// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0023).",
+    [
+     1,
+     4997,
+     8
+    ],
+    [
+     0,
+     4520,
+     8
+    ],
+    " gives XP only",
+    [
+     1,
+     7989,
+     15
+    ],
+    "successful pick of this object\r\n// (relocking with the key and picking again gave the XP again).\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/porticullis/porticullis.asl",
+     "sha256": "dc011d4da914e08f7dd85de9787eaaf42a6c13001c5dd0d40ef2bf1badecd5ce"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0028/human_base.asl",
+     "sha256": "40659e8207167e7e213719c49fe01bb1a212ea5e5ada08d0d4d9906fb21a4007"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/porticullis/porticullis_0028/porticullis.asl",
+   "kind": "patch",
+   "sha256": "96245992696f85009b6410785ee1052e10c35ab1cb0486a5ed492c905e3a8f4a",
+   "ops": [
+    [
+     0,
+     0,
+     1404
+    ],
+    [
+     0,
+     980,
+     13
+    ],
+    [
+     1,
+     2712,
+     9
+    ],
+    [
+     0,
+     1404,
+     16
+    ],
+    "T",
+    [
+     0,
+     1103,
+     10
+    ],
+    [
+     1,
+     2817,
+     9
+    ],
+    [
+     0,
+     1418,
+     463
+    ],
+    "\r\n\r\n// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0023).",
+    [
+     1,
+     4997,
+     8
+    ],
+    [
+     0,
+     560,
+     8
+    ],
+    " gives XP only",
+    [
+     1,
+     7989,
+     15
+    ],
+    "successful pick of this object\r\n// (relocking with the key and picking again gave the XP again).\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/porticullis/porticullis_0028/porticullis.asl",
+     "sha256": "412bcb0b935b9447544913fb7da15364a794b49fd66dcfbcdd94b014108568ff"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0028/human_base.asl",
+     "sha256": "40659e8207167e7e213719c49fe01bb1a212ea5e5ada08d0d4d9906fb21a4007"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/pressurepad_gob/pressurepad_gob.asl",
+   "kind": "patch",
+   "sha256": "70a17b4e0e0d0555f637885cb436ee56b587c1ea1a5ba4f1c6ae42e7762a4411",
+   "ops": [
+    [
+     0,
+     0,
+     2250
+    ],
+    [
+     0,
+     1826,
+     13
+    ],
+    [
+     0,
+     449,
+     10
+    ],
+    [
+     0,
+     2251,
+     15
+    ],
+    [
+     0,
+     234,
+     11
+    ],
+    [
+     1,
+     2817,
+     9
+    ],
+    [
+     0,
+     2264,
+     551
+    ],
+    "\r\n\r\n// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0023).",
+    [
+     1,
+     4997,
+     8
+    ],
+    [
+     0,
+     217,
+     8
+    ],
+    " gives XP only",
+    [
+     1,
+     7989,
+     15
+    ],
+    "successful pick of this object\r\n// (relocking with the key and picking again gave the XP again).\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/pressurepad_gob/pressurepad_gob.asl",
+     "sha256": "c29e36e43c89f96fb52e17b496cfd3e89ed94fd643d61345b917278e499b6ffc"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0028/human_base.asl",
+     "sha256": "40659e8207167e7e213719c49fe01bb1a212ea5e5ada08d0d4d9906fb21a4007"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/sarcophage/sarcophage.asl",
+   "kind": "patch",
+   "sha256": "82f8e7877e28d1cf041bd7220402e455d71857c6c0b83c817cb023e4e09872a8",
+   "ops": [
+    [
+     0,
+     0,
+     2756
+    ],
+    [
+     0,
+     2332,
+     13
+    ],
+    [
+     0,
+     624,
+     10
+    ],
+    [
+     0,
+     2757,
+     15
+    ],
+    [
+     0,
+     188,
+     11
+    ],
+    [
+     1,
+     2817,
+     9
+    ],
+    [
+     0,
+     2770,
+     549
+    ],
+    "\r\n\r\n// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0023).",
+    [
+     1,
+     4997,
+     8
+    ],
+    [
+     0,
+     171,
+     8
+    ],
+    " gives XP only",
+    [
+     1,
+     7989,
+     15
+    ],
+    "successful pick of this object\r\n// (relocking with the key and picking again gave the XP again).\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/sarcophage/sarcophage.asl",
+     "sha256": "260b451f21481b1dff200ddf62f63f8642394ad6d3a0822981bdb7428e88d9a3"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0028/human_base.asl",
+     "sha256": "40659e8207167e7e213719c49fe01bb1a212ea5e5ada08d0d4d9906fb21a4007"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/water_bassin/water_bassin.asl",
+   "kind": "patch",
+   "sha256": "29f521bf364f25d7c7a78ce020664bd1c524d30fce81860b97c4e32207f64603",
+   "ops": [
+    "// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0020).\r\n// Poison",
+    [
+     4,
+     661,
+     8
+    ],
+    "water is counted in doses: every poison potion poured in adds\r\n// one dose, every empty bottle filled while doses remain takes one dose back\r\n// as poison. With no doses left the water is clean again (name, drinking).\r\n// The entity is no longer replaced by a *",
+    [
+     0,
+     341,
+     9
+    ],
+    " object, so its mesh and\r\n//",
+    [
+     4,
+     695,
+     9
+    ],
+    " script stay.",
+    [
+     3,
+     50,
+     9
+    ],
+    [
+     0,
+     7,
+     431
+    ],
+    "if (\u00a7poison_doses",
+    [
+     3,
+     261,
+     12
+    ],
+    "DEC \u00a7poison_doses 1",
+    [
+     4,
+     29436,
+     9
+    ],
+    "\u00a7poison_doses",
+    [
+     4,
+     28343,
+     10
+    ],
+    [
+     0,
+     15,
+     31
+    ],
+    [
+     1,
+     142,
+     48
+    ],
+    [
+     3,
+     197,
+     16
+    ],
+    [
+     0,
+     438,
+     101
+    ],
+    "INC \u00a7poison_doses",
+    [
+     4,
+     33222,
+     8
+    ],
+    [
+     0,
+     14,
+     28
+    ],
+    [
+     1,
+     41,
+     11
+    ],
+    [
+     0,
+     538,
+     36
+    ],
+    [
+     0,
+     636,
+     54
+    ],
+    "if (\u00a7poison_doses > 0",
+    [
+     4,
+     40944,
+     12
+    ],
+    [
+     1,
+     242,
+     20
+    ],
+    "\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/water_bassin/water_bassin.asl",
+     "sha256": "0c05154bbd11946ab6e3caa144a952668b020f4d5c9e422700c25d2895712bcc"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/watering_place_poisoned/watering_place_poisoned.asl",
+     "sha256": "9ae24819fbd6d5a0f6d64a509f7ff6a8fd5a757e88bcc4116f507eeb075c8eeb"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/power_stone_place/power_stone_place_0001/power_stone_place.asl",
+     "sha256": "319ad0c5539293c7ffd2bb5be69d2f35fd48b1e9138e841ee25a3a07a6d93ae0"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0093/human_base.asl",
+     "sha256": "eb043748efa94b87a43e6d7cd32559dccb7f5b10f81b9ae00f3d21c7fb01fd74"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/goblin_test/goblin_test.asl",
+     "sha256": "250104cec65f8d5e67a74d40bd2d0c8e7337595d028b2439ee86064431279649"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/water_bassin_dissident/water_bassin_dissident.asl",
+   "kind": "patch",
+   "sha256": "f1316ecad530edc7dae14d501fe214747eca8096bbf1e53ea63e99635ea2d821",
+   "ops": [
+    "// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0020).\r\n// Poison",
+    [
+     4,
+     661,
+     8
+    ],
+    "water is counted in doses: every poison potion poured in adds\r\n// one dose, every empty bottle filled while doses remain takes one dose back\r\n// as poison. With no doses left the water is clean again (name, drinking).\r\n// The entity is no longer replaced by a *",
+    [
+     0,
+     325,
+     9
+    ],
+    " object, so its mesh and\r\n//",
+    [
+     4,
+     695,
+     9
+    ],
+    " script stay.",
+    [
+     3,
+     50,
+     9
+    ],
+    [
+     0,
+     7,
+     415
+    ],
+    "if (\u00a7poison_doses",
+    [
+     3,
+     261,
+     12
+    ],
+    "DEC \u00a7poison_doses 1",
+    [
+     4,
+     29436,
+     9
+    ],
+    "\u00a7poison_doses",
+    [
+     4,
+     28343,
+     10
+    ],
+    [
+     0,
+     15,
+     31
+    ],
+    [
+     1,
+     142,
+     48
+    ],
+    [
+     3,
+     197,
+     16
+    ],
+    [
+     0,
+     422,
+     101
+    ],
+    "INC \u00a7poison_doses",
+    [
+     4,
+     33222,
+     8
+    ],
+    [
+     0,
+     14,
+     28
+    ],
+    [
+     1,
+     41,
+     11
+    ],
+    [
+     0,
+     522,
+     36
+    ],
+    [
+     0,
+     620,
+     54
+    ],
+    "if (\u00a7poison_doses > 0",
+    [
+     4,
+     40944,
+     12
+    ],
+    [
+     1,
+     242,
+     20
+    ],
+    "\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/water_bassin_dissident/water_bassin_dissident.asl",
+     "sha256": "ec6772054ee721ab82bcba60f19080151ac1e8278bd6ebb3078200c6f1bd05c4"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/watering_place_poisoned/watering_place_poisoned.asl",
+     "sha256": "9ae24819fbd6d5a0f6d64a509f7ff6a8fd5a757e88bcc4116f507eeb075c8eeb"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/power_stone_place/power_stone_place_0001/power_stone_place.asl",
+     "sha256": "319ad0c5539293c7ffd2bb5be69d2f35fd48b1e9138e841ee25a3a07a6d93ae0"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0093/human_base.asl",
+     "sha256": "eb043748efa94b87a43e6d7cd32559dccb7f5b10f81b9ae00f3d21c7fb01fd74"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/goblin_test/goblin_test.asl",
+     "sha256": "250104cec65f8d5e67a74d40bd2d0c8e7337595d028b2439ee86064431279649"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/water_chinka_bedroom/water_chinka_bedroom.asl",
+   "kind": "patch",
+   "sha256": "c8ba6bdec38fe9650422a6b7ff46ea81d059cd4ad714a70503649d8f8c8db984",
+   "ops": [
+    "// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0020).\r\n// Poison",
+    [
+     4,
+     661,
+     8
+    ],
+    "water is counted in doses: every poison potion poured in adds\r\n// one dose, every empty bottle filled while doses remain takes one dose back\r\n// as poison. With no doses left the water is clean again (name, drinking).\r\n// The entity is no longer replaced by a *",
+    [
+     0,
+     338,
+     9
+    ],
+    " object, so its mesh and\r\n//",
+    [
+     4,
+     695,
+     9
+    ],
+    " script stay.",
+    [
+     3,
+     50,
+     9
+    ],
+    [
+     0,
+     7,
+     226
+    ],
+    [
+     0,
+     234,
+     203
+    ],
+    "if (\u00a7poison_doses",
+    [
+     3,
+     261,
+     12
+    ],
+    "DEC \u00a7poison_doses 1",
+    [
+     4,
+     29436,
+     9
+    ],
+    "\u00a7poison_doses",
+    [
+     4,
+     28343,
+     10
+    ],
+    [
+     0,
+     36,
+     30
+    ],
+    [
+     1,
+     142,
+     48
+    ],
+    [
+     3,
+     197,
+     16
+    ],
+    [
+     0,
+     437,
+     101
+    ],
+    "INC \u00a7poison_doses",
+    [
+     4,
+     33222,
+     8
+    ],
+    [
+     1,
+     14,
+     38
+    ],
+    [
+     0,
+     537,
+     36
+    ],
+    [
+     0,
+     482,
+     12
+    ],
+    [
+     1,
+     190,
+     42
+    ],
+    [
+     0,
+     685,
+     21
+    ],
+    "if (\u00a7poison_doses > 0",
+    [
+     4,
+     40944,
+     12
+    ],
+    [
+     1,
+     242,
+     20
+    ],
+    "\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/water_chinka_bedroom/water_chinka_bedroom.asl",
+     "sha256": "02d5df6a1f1157f9142b14d5f5e7ca80016b583b666fb5176ce4e6b63d77c068"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/watering_place_poisoned/watering_place_poisoned.asl",
+     "sha256": "9ae24819fbd6d5a0f6d64a509f7ff6a8fd5a757e88bcc4116f507eeb075c8eeb"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/power_stone_place/power_stone_place_0001/power_stone_place.asl",
+     "sha256": "319ad0c5539293c7ffd2bb5be69d2f35fd48b1e9138e841ee25a3a07a6d93ae0"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0093/human_base.asl",
+     "sha256": "eb043748efa94b87a43e6d7cd32559dccb7f5b10f81b9ae00f3d21c7fb01fd74"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/goblin_test/goblin_test.asl",
+     "sha256": "250104cec65f8d5e67a74d40bd2d0c8e7337595d028b2439ee86064431279649"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/water_lavabo/water_lavabo.asl",
+   "kind": "patch",
+   "sha256": "0d585663e55ef73593f83fdad1403ad4bd84a6ad86f45cea1a37a20d3cc24249",
+   "ops": [
+    "// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0020).\r\n// Poison",
+    [
+     4,
+     661,
+     8
+    ],
+    "water is counted in doses: every poison potion poured in adds\r\n// one dose, every empty bottle filled while doses remain takes one dose back\r\n// as poison. With no doses left the water is clean again (name, drinking).\r\n// The entity is no longer replaced by a *",
+    [
+     0,
+     305,
+     9
+    ],
+    " object, so its mesh and\r\n//",
+    [
+     4,
+     695,
+     9
+    ],
+    " script stay.",
+    [
+     3,
+     50,
+     9
+    ],
+    [
+     0,
+     7,
+     195
+    ],
+    [
+     0,
+     203,
+     199
+    ],
+    "if (\u00a7poison_doses",
+    [
+     3,
+     261,
+     12
+    ],
+    "DEC \u00a7poison_doses 1",
+    [
+     4,
+     29436,
+     9
+    ],
+    "\u00a7poison_doses",
+    [
+     4,
+     28343,
+     10
+    ],
+    [
+     0,
+     15,
+     31
+    ],
+    [
+     1,
+     142,
+     48
+    ],
+    [
+     3,
+     197,
+     16
+    ],
+    [
+     0,
+     402,
+     101
+    ],
+    "INC \u00a7poison_doses",
+    [
+     4,
+     33222,
+     8
+    ],
+    [
+     0,
+     14,
+     28
+    ],
+    [
+     1,
+     41,
+     11
+    ],
+    [
+     0,
+     502,
+     36
+    ],
+    [
+     0,
+     600,
+     54
+    ],
+    "if (\u00a7poison_doses > 0",
+    [
+     4,
+     40944,
+     12
+    ],
+    [
+     1,
+     242,
+     20
+    ],
+    "\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/water_lavabo/water_lavabo.asl",
+     "sha256": "7fd8b0ed167158ebd9f1cf785b5dfc1cb6048081bb5c7d67339231a982d80bec"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/watering_place_poisoned/watering_place_poisoned.asl",
+     "sha256": "9ae24819fbd6d5a0f6d64a509f7ff6a8fd5a757e88bcc4116f507eeb075c8eeb"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/power_stone_place/power_stone_place_0001/power_stone_place.asl",
+     "sha256": "319ad0c5539293c7ffd2bb5be69d2f35fd48b1e9138e841ee25a3a07a6d93ae0"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0093/human_base.asl",
+     "sha256": "eb043748efa94b87a43e6d7cd32559dccb7f5b10f81b9ae00f3d21c7fb01fd74"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/goblin_test/goblin_test.asl",
+     "sha256": "250104cec65f8d5e67a74d40bd2d0c8e7337595d028b2439ee86064431279649"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/water_lavabo_poisoned/water_lavabo_poisoned.asl",
+   "kind": "patch",
+   "sha256": "bddf5caa48cd399d4af0f2c42b2c0d28a2eb92010e3f4dc23589f2c718a3aba3",
+   "ops": [
+    "// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0020).\r\n// The fixed water scripts no longer create this object. It only exists in\r\n// saves made",
+    [
+     4,
+     13103,
+     12
+    ],
+    "fix, where the water was ",
+    [
+     1,
+     306,
+     8
+    ],
+    " once. It holds\r\n// one dose plus \u00a7poison_doses_extra (poison potions poured in later); after\r\n// the last dose is taken it turns back into clean water (",
+    [
+     1,
+     293,
+     12
+    ],
+    ").",
+    [
+     4,
+     40,
+     14
+    ],
+    [
+     0,
+     12,
+     112
+    ],
+    [
+     1,
+     482,
+     21
+    ],
+    "INC \u00a7poison_doses_extra",
+    [
+     4,
+     4058,
+     23
+    ],
+    [
+     1,
+     520,
+     18
+    ],
+    [
+     1,
+     447,
+     35
+    ],
+    [
+     0,
+     124,
+     67
+    ],
+    "if (\u00a7poison_doses_extra",
+    [
+     3,
+     261,
+     12
+    ],
+    "DEC \u00a7poison_doses_extra ",
+    [
+     4,
+     6201,
+     21
+    ],
+    [
+     1,
+     280,
+     25
+    ],
+    [
+     1,
+     291,
+     14
+    ],
+    [
+     4,
+     2340,
+     18
+    ],
+    [
+     1,
+     612,
+     42
+    ],
+    [
+     0,
+     234,
+     30
+    ],
+    "\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/water_lavabo_poisoned/water_lavabo_poisoned.asl",
+     "sha256": "46665bf65ddcaf8e44e9a9645047b870b9d754be2cad2119212a09fe96c72d95"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/water_lavabo/water_lavabo.asl",
+     "sha256": "7fd8b0ed167158ebd9f1cf785b5dfc1cb6048081bb5c7d67339231a982d80bec"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/power_stone_place/power_stone_place_0001/power_stone_place.asl",
+     "sha256": "319ad0c5539293c7ffd2bb5be69d2f35fd48b1e9138e841ee25a3a07a6d93ae0"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0093/human_base.asl",
+     "sha256": "eb043748efa94b87a43e6d7cd32559dccb7f5b10f81b9ae00f3d21c7fb01fd74"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/snake_woman_base/snake_woman_base_0008/snake_woman_base.asl",
+     "sha256": "ea1a357264c9b7689af3d9cbeb0a53d3eb814c9e6092c2b89cf898407984a073"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/watering_place/watering_place.asl",
+   "kind": "patch",
+   "sha256": "54ac988a8f291da9995a2e056f5ab1d3e35625f51282607223c9889c0aaf6a9e",
+   "ops": [
+    "// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0020).\r\n// Poison",
+    [
+     4,
+     661,
+     8
+    ],
+    "water is counted in doses: every poison potion poured in adds\r\n// one dose, every empty bottle filled while doses remain takes one dose back\r\n// as poison. With no doses left the water is clean again (name, drinking).\r\n// The entity is no longer replaced by a *",
+    [
+     0,
+     372,
+     9
+    ],
+    " object, so its mesh and\r\n//",
+    [
+     4,
+     695,
+     9
+    ],
+    " script stay.",
+    [
+     3,
+     50,
+     9
+    ],
+    [
+     0,
+     7,
+     260
+    ],
+    [
+     0,
+     268,
+     203
+    ],
+    "if (\u00a7poison_doses",
+    [
+     3,
+     261,
+     12
+    ],
+    "DEC \u00a7poison_doses 1",
+    [
+     4,
+     29436,
+     9
+    ],
+    "\u00a7poison_doses",
+    [
+     4,
+     28343,
+     10
+    ],
+    [
+     0,
+     15,
+     30
+    ],
+    [
+     1,
+     142,
+     48
+    ],
+    [
+     3,
+     197,
+     16
+    ],
+    [
+     0,
+     471,
+     101
+    ],
+    "INC \u00a7poison_doses",
+    [
+     4,
+     33222,
+     8
+    ],
+    [
+     1,
+     14,
+     38
+    ],
+    [
+     0,
+     571,
+     36
+    ],
+    [
+     0,
+     516,
+     12
+    ],
+    [
+     1,
+     190,
+     42
+    ],
+    "if (\u00a7poison_doses > 0",
+    [
+     4,
+     40944,
+     12
+    ],
+    [
+     1,
+     242,
+     20
+    ],
+    "\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/watering_place/watering_place.asl",
+     "sha256": "5ad5aa533f311990e8c53f0ba19aed2855c27d954aea09704430a8683d0755c5"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/watering_place_poisoned/watering_place_poisoned.asl",
+     "sha256": "9ae24819fbd6d5a0f6d64a509f7ff6a8fd5a757e88bcc4116f507eeb075c8eeb"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/power_stone_place/power_stone_place_0001/power_stone_place.asl",
+     "sha256": "319ad0c5539293c7ffd2bb5be69d2f35fd48b1e9138e841ee25a3a07a6d93ae0"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0093/human_base.asl",
+     "sha256": "eb043748efa94b87a43e6d7cd32559dccb7f5b10f81b9ae00f3d21c7fb01fd74"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/goblin_test/goblin_test.asl",
+     "sha256": "250104cec65f8d5e67a74d40bd2d0c8e7337595d028b2439ee86064431279649"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/fix_inter/watering_place_poisoned/watering_place_poisoned.asl",
+   "kind": "patch",
+   "sha256": "3cdc4563782a21ee55ebe04e6640bb63773497fc23d32044e917761c3d2bc5fc",
+   "ops": [
+    "// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0020).\r\n// The fixed water scripts no longer create this object. It only exists in\r\n// saves made",
+    [
+     4,
+     13103,
+     12
+    ],
+    "fix, where the water was ",
+    [
+     1,
+     306,
+     8
+    ],
+    " once. It holds\r\n// one dose plus \u00a7poison_doses_extra (poison potions poured in later); after\r\n// the last dose is taken it turns back into clean water (",
+    [
+     0,
+     33,
+     10
+    ],
+    "lace).",
+    [
+     4,
+     40,
+     14
+    ],
+    [
+     0,
+     12,
+     111
+    ],
+    [
+     1,
+     482,
+     21
+    ],
+    "INC \u00a7poison_doses_extra",
+    [
+     4,
+     4058,
+     23
+    ],
+    [
+     1,
+     520,
+     18
+    ],
+    [
+     1,
+     447,
+     35
+    ],
+    [
+     0,
+     123,
+     67
+    ],
+    "if (\u00a7poison_doses_extra",
+    [
+     3,
+     261,
+     12
+    ],
+    "DEC \u00a7poison_doses_extra ",
+    [
+     4,
+     6201,
+     21
+    ],
+    [
+     1,
+     280,
+     18
+    ],
+    "ing_place\\\\",
+    [
+     0,
+     33,
+     10
+    ],
+    "lace",
+    [
+     4,
+     2340,
+     18
+    ],
+    [
+     0,
+     190,
+     72
+    ],
+    "\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/watering_place_poisoned/watering_place_poisoned.asl",
+     "sha256": "9ae24819fbd6d5a0f6d64a509f7ff6a8fd5a757e88bcc4116f507eeb075c8eeb"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/water_lavabo/water_lavabo.asl",
+     "sha256": "7fd8b0ed167158ebd9f1cf785b5dfc1cb6048081bb5c7d67339231a982d80bec"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/power_stone_place/power_stone_place_0001/power_stone_place.asl",
+     "sha256": "319ad0c5539293c7ffd2bb5be69d2f35fd48b1e9138e841ee25a3a07a6d93ae0"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0093/human_base.asl",
+     "sha256": "eb043748efa94b87a43e6d7cd32559dccb7f5b10f81b9ae00f3d21c7fb01fd74"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/snake_woman_base/snake_woman_base_0008/snake_woman_base.asl",
+     "sha256": "ea1a357264c9b7689af3d9cbeb0a53d3eb814c9e6092c2b89cf898407984a073"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/items/magic/rune_aam/rune_aam.asl",
+   "kind": "patch",
+   "sha256": "fabfb8e8e16105d55d016d20a87605447f9a2ff5a94c45cf820ebb20eff29319",
+   "ops": [
+    [
+     0,
+     0,
+     974
+    ],
+    [
+     1,
+     12582,
+     18
+    ],
+    [
+     1,
+     1138,
+     17
+    ],
+    "become_taa",
+    [
+     3,
+     1316,
+     9
+    ],
+    [
+     0,
+     12,
+     15
+    ],
+    "taar\r\n",
+    [
+     1,
+     6250,
+     11
+    ],
+    [
+     0,
+     564,
+     8
+    ],
+    "aar]\r\n ",
+    [
+     0,
+     184,
+     17
+    ],
+    "taar",
+    [
+     0,
+     213,
+     9
+    ],
+    [
+     0,
+     221,
+     38
+    ],
+    "taar\r\n  MOVE 33 -2 33\r\n  ROTATE 180 0 ",
+    [
+     1,
+     2264,
+     18
+    ],
+    [
+     0,
+     124,
+     13
+    ],
+    "// Arx Libertatis 3DS port (ADR 0031): the Taar rune is moved",
+    [
+     2,
+     952,
+     14
+    ],
+    "l 1 armory",
+    [
+     1,
+     10231,
+     8
+    ],
+    "the table",
+    [
+     2,
+     967,
+     8
+    ],
+    "hidden room",
+    [
+     4,
+     383,
+     13
+    ],
+    [
+     3,
+     2104,
+     9
+    ],
+    [
+     4,
+     373,
+     8
+    ],
+    " 15, by the owner's decision.\r\n// ",
+    [
+     1,
+     12586,
+     10
+    ],
+    "\"become_taar\": turns a freshly spawned Aam rune into Taar (sent by",
+    [
+     1,
+     732,
+     15
+    ],
+    "20).\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/items/magic/rune_aam/rune_aam.asl",
+     "sha256": "104943f1377fde82cd2d0fe494ad980f1964bd9d07595440cda9375d2656fc19"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/goblin_base/goblin_base_0013/goblin_base.asl",
+     "sha256": "8c8d772304cbcc0b18ce22c5e82365caa9fb54625e5021cd8505446be35d8823"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/lever/lever_0031/lever.asl",
+     "sha256": "89f43e397abe56c4765940e93c8e27de1a381819344a18cc89e453d734becb29"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0017/human_base.asl",
+     "sha256": "d7b116d82685bb7f598468ce3bf9ebb7dea1b8d61b5849ae7721229652bfed78"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/pressurepad_gob/pressurepad_gob_0003/pressurepad_gob.asl",
+     "sha256": "b8034aabd0d2e50630be9a78f9b6d9f3c41f71a79012a71b5d77df634cc200fe"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/items/magic/rune_aam/rune_aam_0007/rune_aam.asl",
+   "kind": "new",
+   "sha256": "bd9e144877038bf148f2d45513ab610e27ff4431e5795ec8d6f16bd557ecfe25"
+  },
+  {
+   "target": "port/graph/obj3d/interactive/items/magic/rune_aam/rune_aam_0008/rune_aam.asl",
+   "kind": "patch",
+   "sha256": "a37e3cec6a053be8a918c4afbd432f73bee87e60b8a15e7b8a361b07496e4f1f",
+   "ops": [
+    "// Arx Libertatis 3DS port (ADR 0031): the Taar rune is moved",
+    [
+     1,
+     952,
+     14
+    ],
+    "l 1 armory\r\n//",
+    [
+     3,
+     388,
+     8
+    ],
+    "table",
+    [
+     1,
+     967,
+     8
+    ],
+    "hidden room",
+    [
+     3,
+     383,
+     13
+    ],
+    [
+     2,
+     2104,
+     9
+    ],
+    [
+     3,
+     373,
+     8
+    ],
+    " 15, by the owner's decision.",
+    [
+     2,
+     115,
+     9
+    ],
+    " {\r\n",
+    [
+     4,
+     35,
+     25
+    ],
+    "\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/items/magic/rune_aam/rune_aam_0008/rune_aam.asl",
+     "sha256": "fd50d05473c29509089ceff11d9708572e6efe3354f0857333f6986183cf6654"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/lever/lever_0031/lever.asl",
+     "sha256": "89f43e397abe56c4765940e93c8e27de1a381819344a18cc89e453d734becb29"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0017/human_base.asl",
+     "sha256": "d7b116d82685bb7f598468ce3bf9ebb7dea1b8d61b5849ae7721229652bfed78"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/pressurepad_gob/pressurepad_gob_0003/pressurepad_gob.asl",
+     "sha256": "b8034aabd0d2e50630be9a78f9b6d9f3c41f71a79012a71b5d77df634cc200fe"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/dead_guard_speared/dead_guard_speared_0001/dead_guard_speared.asl",
+     "sha256": "b5af7a57272241d9c0bb4c388d03c41054924dccf66c0f4d996ec75417348f02"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/items/movable/l2_gobel_chair_02/l2_gobel_chair_02_0004/l2_gobel_chair_02.asl",
+   "kind": "patch",
+   "sha256": "7bc905951ce933a91057d600c50971e2a07921fab53e39ba4bab34321c913ebf",
+   "ops": [
+    "// Arx Libertatis 3DS port: overrides the",
+    [
+     1,
+     853,
+     9
+    ],
+    [
+     2,
+     24,
+     9
+    ],
+    "rom data.pak (ADR 0020).\r\n// The original combine handler counted bone_0058 and at 10 sent the cheat\r\n// event",
+    [
+     1,
+     105,
+     16
+    ],
+    "all runes and cheat items). Removed by the project\r\n// owner's ",
+    [
+     1,
+     36732,
+     8
+    ],
+    "; only the physics handler is kept.",
+    [
+     0,
+     156,
+     54
+    ],
+    "\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/items/movable/l2_gobel_chair_02/l2_gobel_chair_02_0004/l2_gobel_chair_02.asl",
+     "sha256": "c2e6e83d6d60030984f084a22d580bdd891226c0bf50af0b155ccb3d34f70aec"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/ratman_base/ratman_base.asl",
+     "sha256": "6761cfaa09c2fcdac486468b06136fa45545b437e777186d7c0388d6c8b4af5b"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/chest_metal/chest_metal.asl",
+     "sha256": "076350be46566bcd27f0fff418a5d0bfc29ca2a8df90e77770441f45da39da0c"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/items/movable/plate_clean/plate_clean_0020/plate_clean.asl",
+   "kind": "new",
+   "sha256": "40ea58467d7af42cb879bf4d4d7514a0505b98e429dfc7369f237b6e2abd9518"
+  },
+  {
+   "target": "port/graph/obj3d/interactive/items/provisions/bone/bone_0058/bone.asl",
+   "kind": "patch",
+   "sha256": "742a7f2f72ff200174e0bea0ef589f8e0c75efdf92f9d709608962aa3cbb1c88",
+   "ops": [
+    "// Arx Libertatis 3DS port: overrides the insta",
+    [
+     4,
+     21,
+     12
+    ],
+    "rom data.pak (ADR 0020).",
+    [
+     2,
+     68,
+     13
+    ],
+    "bone",
+    [
+     1,
+     23,
+     14
+    ],
+    "chair cheat (combine it 10 times with\r\n// l2_g",
+    [
+     5,
+     2211,
+     12
+    ],
+    "2_0004 to get all runes and the cheat items). Removed by the\r\n// project owner's decision.",
+    [
+     1,
+     53,
+     14
+    ],
+    [
+     3,
+     36,
+     24
+    ],
+    "\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/items/provisions/bone/bone_0058/bone.asl",
+     "sha256": "8c210f520a3b6aa10300086501e3325d66d959481e82fa17d09634e68f3b71fd"
+    },
+    {
+     "source": "graph/obj3d/interactive/items/special/sausage/sausage_0084/sausage.asl",
+     "sha256": "95bd42ae92f5b6bd50f845bb10d887eac0bca5af3991b081b7f8328d990ce4b8"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/public_notice/public_notice_0007/public_notice.asl",
+     "sha256": "dcd4e9578f8d3ab56a16b7d5b75ce85a6005dc40790356f1d6ff819f383449e3"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/dead_guard_speared/dead_guard_speared_0001/dead_guard_speared.asl",
+     "sha256": "b5af7a57272241d9c0bb4c388d03c41054924dccf66c0f4d996ec75417348f02"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/chest_metal/chest_metal.asl",
+     "sha256": "076350be46566bcd27f0fff418a5d0bfc29ca2a8df90e77770441f45da39da0c"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/goblin_base/goblin_base_0023/goblin_base.asl",
+     "sha256": "188c04044f4c2a1e7d119071f2274b4479165565e91cb8f86315d2dcf87b20d7"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/items/provisions/bottle_water/bottle_water.asl",
+   "kind": "patch",
+   "sha256": "e2a1f4d5ccf4a243e444b02ecf4fd0b6834c13d903a96e73229b1fa973328c69",
+   "ops": [
+    [
+     0,
+     0,
+     866
+    ],
+    "IF (^AMOUNT >",
+    [
+     0,
+     902,
+     11
+    ],
+    "T \u00a7strange_rest ^AMOU",
+    [
+     4,
+     2103,
+     12
+    ],
+    "trange_res",
+    [
+     3,
+     478,
+     12
+    ],
+    "UNT",
+    [
+     4,
+     2974,
+     8
+    ],
+    "SUB",
+    [
+     0,
+     800,
+     8
+    ],
+    "_GIVE_RES",
+    [
+     1,
+     29491,
+     21
+    ],
+    ">>STRANGE_GIVE_RES",
+    [
+     1,
+     43180,
+     10
+    ],
+    "trange_rest <",
+    [
+     1,
+     40,
+     13
+    ],
+    [
+     2,
+     63,
+     21
+    ],
+    [
+     0,
+     48,
+     19
+    ],
+    "water",
+    [
+     0,
+     58,
+     9
+    ],
+    "water\"\r\n DEC \u00a7strange_rest",
+    [
+     1,
+     42568,
+     10
+    ],
+    "STRANGE_GIVE_REST",
+    [
+     0,
+     875,
+     89
+    ],
+    "\r\n\r\n// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0023).\r\n// The cauldron (lamp_goblin2_0003) sends",
+    [
+     0,
+     800,
+     9
+    ],
+    "to a whole stack of water\r\n// bottles (bug #1524). Only one bottle becomes the strange potion, the rest\r\n//",
+    [
+     1,
+     2057,
+     8
+    ],
+    "stack goes",
+    [
+     1,
+     2715,
+     11
+    ],
+    [
+     1,
+     3630,
+     10
+    ],
+    "s plain water.\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/items/provisions/bottle_water/bottle_water.asl",
+     "sha256": "e85699adc230cfeb9e8befcd86a00a185dd9fbfa694adbba1b9604a65d8b29f3"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base.asl",
+     "sha256": "49e428df317fe9cf076a9ef7fcc9fb73ba82c87b0fbc6dd592406acd2e578845"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0167/human_base.asl",
+     "sha256": "75ad6d691c0160288d05423286af3fb8246857d5521bada62ecdd9f4b2364680"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/fire_camp/fire_camp_0005/fire_camp.asl",
+     "sha256": "9447bc890420e553c0f935a249a504aeb661f3f7a5b52b1ce86b25f6637608d9"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/meteor_akbaa/meteor_akbaa.asl",
+     "sha256": "eec33738ffa813d748fc20ba1635a2fde729ed3c7fb7f102e62ca7f4ef6db959"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/items/provisions/fishing_pole/fishing_pole.asl",
+   "kind": "patch",
+   "sha256": "1c9b3b39a466a2d64fcbefda8af5dcb67cd17891168a483735d433f8ad81c136",
+   "ops": [
+    [
+     0,
+     0,
+     452
+    ],
+    [
+     0,
+     216,
+     37
+    ],
+    [
+     0,
+     450,
+     468
+    ],
+    "\r\n\r\n// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0023).\r\n// The pole is cut into rope and pole only",
+    [
+     1,
+     761,
+     8
+    ],
+    [
+     1,
+     747,
+     8
+    ],
+    [
+     2,
+     948,
+     8
+    ],
+    ": cutting\r\n// it inside a shop chest gave a free rope every time.\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/items/provisions/fishing_pole/fishing_pole.asl",
+     "sha256": "b392a4a6996eaf34ab6db1d2a23aca4d80b6a654fea8ffa2ecdcf9ec577b25e2"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/secret_button/secret_button_0020/secret_button.asl",
+     "sha256": "5920329d29acd32f6fbb1f429ea662fb757c3bd867a8e132c233a489e52941f0"
+    },
+    {
+     "source": "graph/obj3d/interactive/items/quest_item/krahoz/krahoz_0001/krahoz.asl",
+     "sha256": "0eb82eafc1bdd2dd636bfc7379190a0bdb6c13bf31d94b46f5db0e5486aa6acd"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/items/provisions/notes_book/notes_book.asl",
+   "kind": "new",
+   "sha256": "05d3c60dc5b73d52cc5824312e2f3f693dde8790c5e3139a8633d471edb70550"
+  },
+  {
+   "target": "port/graph/obj3d/interactive/items/provisions/notes_book/notes_book[icon].bmp",
+   "kind": "copy",
+   "source": "graph/obj3d/interactive/items/quest_item/book/book[icon].bmp",
+   "sha256": "c794d86b1e819b767594c03b9fca1fe38b7c7fb9a1fd1655e3014ab19e67c3d1"
+  },
+  {
+   "target": "port/graph/obj3d/interactive/items/quest_item/puzzle_orb_crypt/puzzle_orb_crypt.asl",
+   "kind": "patch",
+   "sha256": "639c231b1acdb64d2afc69a80fe63b7594a8ab83c6edd3705ae1fd56b6832fe0",
+   "ops": [
+    "// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0022).\r\n// The original ",
+    [
+     0,
+     151,
+     10
+    ],
+    "was a debug helper: on any",
+    [
+     0,
+     153,
+     8
+    ],
+    "event it printed a\r\n// debug lin",
+    [
+     4,
+     12438,
+     13
+    ],
+    "ed the orb. Nothing",
+    [
+     4,
+     9834,
+     8
+    ],
+    "game sends",
+    [
+     0,
+     153,
+     8
+    ],
+    "to the orb\r\n// on purpose, but broadcasts reach it: the pickaxe and the shovel send\r\n//",
+    [
+     0,
+     153,
+     8
+    ],
+    "\"PICKAXE\"/\"SHOVEL\" to every item within 300 units (also to items in\r\n",
+    [
+     3,
+     437,
+     13
+    ],
+    "'s bag), the forge levers send",
+    [
+     0,
+     153,
+     8
+    ],
+    "\"INGOT\" to items in their\r\n// zone. Using a pickaxe",
+    [
+     2,
+     383,
+     13
+    ],
+    "orb lost the quest item (bug #862).\r\n// The orb now ignores CUSTOM.",
+    [
+     3,
+     77,
+     17
+    ],
+    [
+     0,
+     15,
+     150
+    ],
+    [
+     0,
+     137,
+     12
+    ]
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/items/quest_item/puzzle_orb_crypt/puzzle_orb_crypt.asl",
+     "sha256": "c903652379d27a4a5444e90646c6f79eb7ddf336525eb502aceeaa494c072458"
+    },
+    {
+     "source": "graph/obj3d/interactive/items/special/sausagev/sausagev.asl",
+     "sha256": "e4561ce9e7e42de8f71937878a95bff83d8755b6e06a7b68bce2d83677ae0423"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/pressurepad_gob/pressurepad_gob_0003/pressurepad_gob.asl",
+     "sha256": "b8034aabd0d2e50630be9a78f9b6d9f3c41f71a79012a71b5d77df634cc200fe"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0058/human_base.asl",
+     "sha256": "63d37ccb42ea89c526d024e22629af333c2429714dbdb2a5dd215de476950908"
+    },
+    {
+     "source": "graph/obj3d/interactive/player/g.asl",
+     "sha256": "e4115df9bb7b08a7eb63be74c0cac5ad9cb7c40f304da5391eef563b8a31460e"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/items/tools/portable_apparatus/portable_apparatus.asl",
+   "kind": "patch",
+   "sha256": "f3ca311ff9e4efdc95f7cfead2d3f724ab8cf70b07d6549e8ab0b458493449dc",
+   "ops": [
+    [
+     0,
+     0,
+     33
+    ],
+    "portable",
+    [
+     0,
+     32,
+     11
+    ],
+    [
+     3,
+     498,
+     16
+    ],
+    [
+     2,
+     91,
+     21
+    ],
+    [
+     4,
+     67,
+     15
+    ],
+    [
+     1,
+     75,
+     35
+    ],
+    "99",
+    [
+     0,
+     43,
+     1617
+    ],
+    [
+     6,
+     256,
+     35
+    ],
+    "armory_place",
+    [
+     0,
+     165,
+     8
+    ],
+    "MOVE -35 0 -35",
+    [
+     3,
+     582,
+     28
+    ]
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/fix_inter/apparatus/apparatus.asl",
+     "sha256": "c96e52049b549788d7175279102fd7050c19992afedfd75c2317d34bf8dd5f15"
+    },
+    {
+     "source": "graph/obj3d/interactive/items/quest_item/mithril_chunk/mithril_chunk.asl",
+     "sha256": "6eab0bd049b3c2a0660677bdb579e715930f1374bec0e02001fcaebf9f450497"
+    },
+    {
+     "source": "graph/obj3d/interactive/items/quest_item/jewel_troll/jewel_troll.asl",
+     "sha256": "0733f7a13cc824c4853d9b666c3eedeb2dd7b63f7d02194f623b8eb0d4344a07"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/troll_base/troll_base_0017/troll_base.asl",
+     "sha256": "4a373336b57dcc84cdc4d9e5d395bc9936aa87563bf0da50a9ca90ed64dc4604"
+    },
+    {
+     "source": "graph/obj3d/interactive/items/movable/skull02/skull02.asl",
+     "sha256": "332b2673ccb7b502d61bb5b21afe26b018bedf374b8a40783090149d1b4a5a0e"
+    },
+    {
+     "source": "graph/obj3d/interactive/items/jewelry/gold_coin/gold_coin.asl",
+     "sha256": "70a86e1b9ea349cb5c91aea2ee37667ee819e5f32bb03688fef69a219ba64e52"
+    },
+    {
+     "source": "graph/obj3d/interactive/items/provisions/ribs_mini/ribs_mini.asl",
+     "sha256": "ff63341be4d5c2a453a23d7b5d6ad7d7a1a885fe1f512e4d59536c40f8f66ce1"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/items/weapons/arrows/arrows.asl",
+   "kind": "patch",
+   "sha256": "3d94ad2eedf2aeb2960ad1c3438fe780e158ce8a38356493cddb489c9eb09691",
+   "ops": [
+    [
+     0,
+     0,
+     723
+    ],
+    "\r\n// Starter equipment beside the early Taar rune (level 15).\r\nON",
+    [
+     0,
+     404,
+     8
+    ],
+    [
+     0,
+     151,
+     17
+    ],
+    "!= \"starter_equipment\")",
+    [
+     0,
+     272,
+     10
+    ],
+    "MOVE -65 -15 45",
+    [
+     1,
+     9,
+     17
+    ],
+    "100",
+    [
+     0,
+     124,
+     14
+    ]
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/items/weapons/arrows/arrows.asl",
+     "sha256": "45a1e8d1c35054b2fc16c44275351377de12a930721d46ee7c0cebc9664dac5a"
+    },
+    {
+     "source": "graph/obj3d/interactive/items/provisions/bone/bone_0002/bone.asl",
+     "sha256": "7482c993131c26a5300d22767ac22e49cf19bb80f11b5cadf32c1790f3f4bb7c"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/corpse/corpse_0083/corpse.asl",
+     "sha256": "2b412a0e349c7afbaa28c443d1dc0da02c260aad322ed41e7eeefc3cd893380d"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/items/weapons/bow/bow.asl",
+   "kind": "patch",
+   "sha256": "019b7137aaf461cd4cc718160b365857d0a763003fef0234290d79757fd5e918",
+   "ops": [
+    [
+     0,
+     0,
+     7322
+    ],
+    "\r\n\r\n// Starter equipment beside the early Taar rune (level 15).\r\nON",
+    [
+     0,
+     909,
+     8
+    ],
+    [
+     0,
+     2583,
+     20
+    ],
+    "\"starter_equipment\"",
+    [
+     0,
+     386,
+     11
+    ],
+    "MOVE -110 -15 0\r\n SET",
+    [
+     0,
+     4459,
+     11
+    ],
+    "80",
+    [
+     0,
+     281,
+     14
+    ]
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/items/weapons/bow/bow.asl",
+     "sha256": "522dc0eb43db5e0b3015ba5b6e5cad5bea2757f9641e5699af89e4798e61d511"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/items/weapons/short_sword/short_sword.asl",
+   "kind": "patch",
+   "sha256": "fc7b638961b7c633e792c3fc8e63359094e3b3682d4068a21b693982236a848a",
+   "ops": [
+    [
+     0,
+     0,
+     7275
+    ],
+    "\r\n\r\n// Starter equipment beside the early Taar rune (level 15).\r\nON",
+    [
+     0,
+     828,
+     8
+    ],
+    [
+     0,
+     2468,
+     20
+    ],
+    "\"starter_equipment\"",
+    [
+     0,
+     481,
+     11
+    ],
+    "MOVE 0 -15 -75\r\n SET",
+    [
+     0,
+     4344,
+     17
+    ],
+    [
+     0,
+     381,
+     11
+    ]
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/items/weapons/short_sword/short_sword.asl",
+     "sha256": "c09bce7a67627a7b6069026cab76af21f69361af2216bf1daad979a9baf6ac2a"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/npc/goblin_base/goblin_base_0017/goblin_base.asl",
+   "kind": "patch",
+   "sha256": "d020622d6e0efa89448ee63fb2be1174922b9037a0b2c267bfb6945e6ee03ee4",
+   "ops": [
+    "// Arx Libertatis 3DS port: overrides the insta",
+    [
+     3,
+     21,
+     12
+    ],
+    "rom data.pak (ADR 0022).\r\n// Atok the traitor, goblin castle.\r\n// Bug #1621: the trap",
+    [
+     1,
+     723,
+     9
+    ],
+    "idol thief (zone",
+    [
+     0,
+     543,
+     10
+    ],
+    [
+     1,
+     2195,
+     8
+    ],
+    "weaponry door)\r\n// is armed only when",
+    [
+     2,
+     2031,
+     9
+    ],
+    " guard unlocks",
+    [
+     2,
+     2031,
+     9
+    ],
+    " after the talk with\r\n// Alotar. A",
+    [
+     1,
+     15163,
+     9
+    ],
+    "ho picked the locks",
+    [
+     2,
+     2028,
+     12
+    ],
+    " and",
+    [
+     2,
+     2028,
+     8
+    ],
+    "chest never\r\n// armed it, so Atok stayed friendly. Now Atok arms it himself when he learns\r\n// the idol is gone (the same UNLOCK the guard sends).\r\n// Bug #1621/#1433: Atok's scene bef",
+    [
+     0,
+     7345,
+     8
+    ],
+    "fight (CINE2) takes the ",
+    [
+     1,
+     6802,
+     8
+    ],
+    "\r\n// aw",
+    [
+     4,
+     7622,
+     9
+    ],
+    "he reaches",
+    [
+     0,
+     3317,
+     12
+    ],
+    ". If he died",
+    [
+     4,
+     4913,
+     12
+    ],
+    "(",
+    [
+     1,
+     15229,
+     14
+    ],
+    "\r\n// him) or got stuck, the ",
+    [
+     1,
+     6802,
+     8
+    ],
+    " never came back. Now the scene ends if he\r\n// dies, and after 20 s without reaching the",
+    [
+     1,
+     1236,
+     8
+    ],
+    "he is placed there.\r\n",
+    [
+     0,
+     0,
+     3074
+    ],
+    [
+     0,
+     6715,
+     32
+    ],
+    "UNLOCK",
+    [
+     0,
+     3065,
+     220
+    ],
+    [
+     2,
+     1574,
+     13
+    ],
+    "cine !",
+    [
+     1,
+     9381,
+     19
+    ],
+    [
+     0,
+     97,
+     8
+    ],
+    [
+     1,
+     7002,
+     20
+    ],
+    [
+     0,
+     6702,
+     11
+    ],
+    " TIMERcinesafe",
+    [
+     1,
+     7479,
+     12
+    ],
+    "loo",
+    [
+     4,
+     4433,
+     13
+    ],
+    "poue",
+    [
+     1,
+     17235,
+     8
+    ],
+    [
+     0,
+     5902,
+     16
+    ],
+    [
+     0,
+     5516,
+     19
+    ],
+    [
+     0,
+     4685,
+     44
+    ],
+    [
+     0,
+     5977,
+     9
+    ],
+    [
+     4,
+     12166,
+     34
+    ],
+    [
+     0,
+     3302,
+     3166
+    ],
+    "TIMERcinesafe",
+    [
+     2,
+     1240,
+     11
+    ],
+    "CINE_SAF",
+    [
+     0,
+     6464,
+     16
+    ],
+    "CINE_SAF",
+    [
+     1,
+     11798,
+     8
+    ],
+    "\u00a7reach",
+    [
+     1,
+     9290,
+     18
+    ],
+    [
+     2,
+     1521,
+     17
+    ],
+    "27",
+    [
+     4,
+     4611,
+     13
+    ],
+    [
+     0,
+     715,
+     30
+    ],
+    [
+     0,
+     3377,
+     13
+    ],
+    [
+     0,
+     6468,
+     20
+    ],
+    "TIMERcinesafe",
+    [
+     1,
+     11753,
+     12
+    ],
+    "reach",
+    [
+     1,
+     9290,
+     23
+    ],
+    "reached 1",
+    [
+     0,
+     6485,
+     3175
+    ]
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/npc/goblin_base/goblin_base_0017/goblin_base.asl",
+     "sha256": "3cb6360e973a71145c6a2123f077c1c6d2955c894ea4faea24b1e55ad10414cd"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/golem/golem.asl",
+     "sha256": "0f2b0017ecf059e173b32ae0e6eb56507de73f763f021e47ba4099721a11ea6a"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0108/human_base.asl",
+     "sha256": "7c8ff0e990bbf7afe54284413e84b2604b3d739be4ce28f4175d885d7a756c85"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/chest_metal/chest_metal.asl",
+     "sha256": "076350be46566bcd27f0fff418a5d0bfc29ca2a8df90e77770441f45da39da0c"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/dragon_ice/dragon_ice.asl",
+     "sha256": "fa9a5885756d29a2dcf9b59686e58219b8f6c49eb9909a1d0e9dd298de002f49"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/npc/goblin_base/goblin_base_0027/goblin_base.asl",
+   "kind": "patch",
+   "sha256": "b6b059748a31fbe597c44e8b87275fb3dd15c23ff87d9d6378652015d055d3b0",
+   "ops": [
+    "// Arx Libertatis 3DS port: overrides the insta",
+    [
+     4,
+     21,
+     12
+    ],
+    "rom data.pak (ADR 0022).\r\n// Water clan",
+    [
+     0,
+     4768,
+     8
+    ],
+    "(level 18), the \"who caught the bigger fish\" scene.\r\n// Bug #1543: the scene takes the controls",
+    [
+     1,
+     52,
+     17
+    ],
+    "enters\r\n//",
+    [
+     0,
+     2854,
+     16
+    ],
+    " and goes on only by",
+    [
+     0,
+     3564,
+     8
+    ],
+    "events exchanged with\r\n//",
+    [
+     0,
+     5022,
+     17
+    ],
+    ". If that",
+    [
+     0,
+     4768,
+     8
+    ],
+    "is dead or does not answer (the reporter\r\n// had shot at the goblins), the screen stayed in cinema mode for good. Now a\r\n// watchdog (40 s si",
+    [
+     1,
+     146,
+     8
+    ],
+    "last step) ends the scene and hands out the\r\n// mission as the normal end of the talk does.\r\n// Als",
+    [
+     3,
+     390,
+     13
+    ],
+    "key",
+    [
+     0,
+     8444,
+     20
+    ],
+    "(space",
+    [
+     2,
+     2725,
+     12
+    ],
+    "_) is fixed.",
+    [
+     1,
+     169,
+     19
+    ],
+    [
+     0,
+     17,
+     2979
+    ],
+    "TIMERfishsafe 1 40",
+    [
+     0,
+     12251,
+     8
+    ],
+    "SH_SAFE",
+    [
+     0,
+     2990,
+     1538
+    ],
+    "TIMERfishsafe 1 40",
+    [
+     0,
+     12251,
+     8
+    ],
+    "SH_SAF",
+    [
+     0,
+     544,
+     8
+    ],
+    [
+     0,
+     4532,
+     466
+    ],
+    "< 5) TIMERfishsafe 1 40",
+    [
+     0,
+     12251,
+     8
+    ],
+    "SH_SAF",
+    [
+     2,
+     2785,
+     11
+    ],
+    [
+     0,
+     4988,
+     1082
+    ],
+    "TIMERfishsafe",
+    [
+     2,
+     628,
+     17
+    ],
+    [
+     0,
+     6075,
+     905
+    ],
+    "FISH_SAF",
+    [
+     0,
+     8570,
+     9
+    ],
+    [
+     0,
+     574,
+     9
+    ],
+    ">",
+    [
+     0,
+     3680,
+     13
+    ],
+    [
+     0,
+     569,
+     14
+    ],
+    "6",
+    [
+     0,
+     4702,
+     25
+    ],
+    [
+     2,
+     4519,
+     22
+    ],
+    [
+     0,
+     5935,
+     13
+    ],
+    [
+     0,
+     7100,
+     20
+    ],
+    [
+     0,
+     6988,
+     1468
+    ],
+    [
+     2,
+     1867,
+     8
+    ],
+    [
+     0,
+     8464,
+     6900
+    ]
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/npc/goblin_base/goblin_base_0027/goblin_base.asl",
+     "sha256": "a1c8e9ef356eaebb4319e41f46ed3cc5c46d413f25d70f52f00c2c8579ae9734"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/light_door/light_door_0044/light_door.asl",
+     "sha256": "9aca20e1d1a2278069d5d777a164c2e8d81763b65b3a367334dcc4c2c9dd0247"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/goblin_base/goblin_base_0048/goblin_base.asl",
+     "sha256": "faf60746b0ff767dab2103f49d1e662f94ed67426944303a5c28ad160443ef5f"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/pressurepad_gob/pressurepad_gob_0003/pressurepad_gob.asl",
+     "sha256": "b8034aabd0d2e50630be9a78f9b6d9f3c41f71a79012a71b5d77df634cc200fe"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/chest_metal/chest_metal.asl",
+     "sha256": "076350be46566bcd27f0fff418a5d0bfc29ca2a8df90e77770441f45da39da0c"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/npc/human_base/human_base_0016/human_base.asl",
+   "kind": "patch",
+   "sha256": "67a44c756f48c6a325a9deaae051be19181542b9a3423ab4f02d85c851c6733f",
+   "ops": [
+    [
+     0,
+     0,
+     7313
+    ],
+    "IF (\u00a7diary_xp",
+    [
+     0,
+     1986,
+     12
+    ],
+    [
+     0,
+     7313,
+     69
+    ],
+    "NOP\r\n",
+    [
+     0,
+     1274,
+     11
+    ],
+    "}",
+    [
+     0,
+     347,
+     9
+    ],
+    "iary_xp",
+    [
+     0,
+     3949,
+     12
+    ],
+    [
+     0,
+     7320,
+     147
+    ],
+    "\r\n\r\n// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0023).\r\n",
+    [
+     0,
+     0,
+     17
+    ],
+    ": showing his diary gives the XP only",
+    [
+     1,
+     7993,
+     15
+    ],
+    ".\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0016/human_base.asl",
+     "sha256": "1cb97b96ac140b329f154beff5bc983d5b3984fb32fba6615f5b600b25587fac"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0028/human_base.asl",
+     "sha256": "40659e8207167e7e213719c49fe01bb1a212ea5e5ada08d0d4d9906fb21a4007"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/npc/human_base/human_base_0028/human_base.asl",
+   "kind": "patch",
+   "sha256": "4cf950aafb50263f4a1e7074ce286ccca81f84fbba6bc28347bda59fa7a16447",
+   "ops": [
+    "// Arx Libertatis 3DS port: overrides the insta",
+    [
+     2,
+     21,
+     12
+    ],
+    "rom data.pak (ADR 0022).\r\n",
+    [
+     0,
+     2916,
+     9
+    ],
+    ", the prisoner",
+    [
+     0,
+     6582,
+     11
+    ],
+    "lin jail (level 1).\r\n// Bug #1617: after",
+    [
+     1,
+     55,
+     12
+    ],
+    "frees him (OUT)",
+    [
+     1,
+     2477,
+     14
+    ],
+    [
+     1,
+     5396,
+     8
+    ],
+    "takes the\r\n// controls and the talk starts only when",
+    [
+     0,
+     2918,
+     8
+    ],
+    "reaches",
+    [
+     0,
+     2493,
+     12
+    ],
+    " via\r\n//",
+    [
+     0,
+     2441,
+     12
+    ],
+    ". When",
+    [
+     0,
+     134,
+     11
+    ],
+    " w",
+    [
+     0,
+     125,
+     10
+    ],
+    "inside Kultar's cell,",
+    [
+     0,
+     2918,
+     10
+    ],
+    "lks",
+    [
+     0,
+     3776,
+     8
+    ],
+    [
+     0,
+     2677,
+     9
+    ],
+    "door first and, as reported, then circles without arriving: the\r\n// scene never starts and",
+    [
+     1,
+     55,
+     12
+    ],
+    "keeps no controls. Nothing else ends it.\r\n// Now, if he has not arrived after 20 s, he is placed at",
+    [
+     0,
+     2493,
+     12
+    ],
+    " and the\r\n// talk starts.",
+    [
+     1,
+     1076,
+     18
+    ],
+    [
+     0,
+     16,
+     2687
+    ],
+    "TIMERoutsafe",
+    [
+     0,
+     1680,
+     10
+    ],
+    [
+     0,
+     2703,
+     6646
+    ],
+    "TIMERoutsafe 1 20",
+    [
+     0,
+     6877,
+     9
+    ],
+    "_SAF",
+    [
+     0,
+     8400,
+     39
+    ],
+    [
+     0,
+     9381,
+     941
+    ],
+    "OUT_SAF",
+    [
+     1,
+     6655,
+     9
+    ],
+    [
+     0,
+     9126,
+     22
+    ],
+    [
+     1,
+     6053,
+     18
+    ],
+    "5",
+    [
+     2,
+     2508,
+     8
+    ],
+    [
+     1,
+     8276,
+     17
+    ],
+    [
+     1,
+     20372,
+     41
+    ],
+    [
+     0,
+     2810,
+     14
+    ],
+    [
+     0,
+     2829,
+     18
+    ],
+    [
+     0,
+     10310,
+     890
+    ]
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0028/human_base.asl",
+     "sha256": "40659e8207167e7e213719c49fe01bb1a212ea5e5ada08d0d4d9906fb21a4007"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0082/human_base.asl",
+     "sha256": "909e5b2f6de4a6f7f354d5965aa6d42571bae38bebb2e72fa7665534df464b22"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/chest_metal/chest_metal.asl",
+     "sha256": "076350be46566bcd27f0fff418a5d0bfc29ca2a8df90e77770441f45da39da0c"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/npc/human_base/human_base_0035/human_base.asl",
+   "kind": "patch",
+   "sha256": "e8b285b8df5289f53a87977119926bdd60f7b881c06262deac31bcfa1dcfe310",
+   "ops": [
+    [
+     0,
+     0,
+     110
+    ],
+    "XP_VALUE 0",
+    [
+     0,
+     103,
+     1997
+    ],
+    "\r\n\r\n// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0023).\r\n// Ghost in the snake women temple (bug #309): invulnerable and removed by\r\n// script, but the engine pays its XP value for every lethal poison tick.\r\n// Its XP value is set to 0 after the class sets it.\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0035/human_base.asl",
+     "sha256": "fab81fa3e0b2b9e15696f826b473ae32ed191d73a8716f0df363cfea120e20b6"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/npc/human_base/human_base_0063/human_base.asl",
+   "kind": "patch",
+   "sha256": "1901c61bbc57fa26c69e48cf977248c1ed051561f6c9696c5eb3d1d81c58c316",
+   "ops": [
+    "// Arx Libertatis 3DS port: overrides the insta",
+    [
+     5,
+     21,
+     12
+    ],
+    "rom data.pak (ADR 0022).\r\n// Bug #1620:",
+    [
+     1,
+     737,
+     17
+    ],
+    "reports the cleared rocks",
+    [
+     3,
+     7731,
+     13
+    ],
+    "after\r\n",
+    [
+     3,
+     0,
+     10
+    ],
+    [
+     2,
+     122,
+     13
+    ],
+    "jail (the diary was shown",
+    [
+     3,
+     9584,
+     10
+    ],
+    "or",
+    [
+     3,
+     7731,
+     12
+    ],
+    [
+     4,
+     8523,
+     10
+    ],
+    "),",
+    [
+     3,
+     7734,
+     9
+    ],
+    "'s scene waits for Carlo to break in with",
+    [
+     3,
+     8838,
+     11
+    ],
+    " news.\r\n// The jailed Carlo (",
+    [
+     0,
+     1598,
+     10
+    ],
+    ") ignored",
+    [
+     3,
+     7734,
+     9
+    ],
+    "'s TALK, the scene never\r\n// ended",
+    [
+     4,
+     8559,
+     16
+    ],
+    "stayed",
+    [
+     6,
+     5641,
+     9
+    ],
+    "controls. Now the jailed Carlo skips\r\n// the break-in: he shows",
+    [
+     3,
+     8838,
+     11
+    ],
+    " blood as he does on his way out and tells\r\n//",
+    [
+     3,
+     7734,
+     10
+    ],
+    "he is gone, s",
+    [
+     3,
+     7733,
+     11
+    ],
+    "hands ov",
+    [
+     3,
+     9005,
+     13
+    ],
+    "key",
+    [
+     4,
+     8559,
+     9
+    ],
+    "scene ends.",
+    [
+     4,
+     40,
+     27
+    ],
+    [
+     0,
+     25,
+     2338
+    ],
+    [
+     0,
+     787,
+     20
+    ],
+    [
+     3,
+     5842,
+     14
+    ],
+    "jail_breaki",
+    [
+     4,
+     13926,
+     17
+    ],
+    [
+     0,
+     2617,
+     10
+    ],
+    "jail_breaki",
+    [
+     5,
+     1500,
+     11
+    ],
+    [
+     0,
+     2594,
+     30
+    ],
+    [
+     0,
+     2118,
+     52
+    ],
+    [
+     0,
+     2168,
+     48
+    ],
+    [
+     0,
+     3058,
+     17
+    ],
+    "4",
+    [
+     0,
+     3076,
+     69
+    ],
+    [
+     0,
+     2358,
+     1554
+    ]
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0063/human_base.asl",
+     "sha256": "32e98eba59cbfc628ec9320f78336bfb1175df4a2eedbc22375fa57710274d56"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/secret_button/secret_button_0020/secret_button.asl",
+     "sha256": "5920329d29acd32f6fbb1f429ea662fb757c3bd867a8e132c233a489e52941f0"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/anvil/anvil.asl",
+     "sha256": "99f55e676b6f00aff629d8600419da7d53c644541bd25e3c314794d108f6e502"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0078/human_base.asl",
+     "sha256": "97b59cec34d0001a7972c24f5478082253cce10d91c3930300727963edd632f5"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/snake_woman_base/snake_woman_base_0008/snake_woman_base.asl",
+     "sha256": "ea1a357264c9b7689af3d9cbeb0a53d3eb814c9e6092c2b89cf898407984a073"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/chest_metal/chest_metal.asl",
+     "sha256": "076350be46566bcd27f0fff418a5d0bfc29ca2a8df90e77770441f45da39da0c"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/troll_base/troll_base_0016/troll_base.asl",
+     "sha256": "e3ff3a0f786c0bb8d5bc4e08c3caaa45a905e50ca18d0bd39bdc443a1f1d93d1"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/npc/human_base/human_base_0182/human_base.asl",
+   "kind": "patch",
+   "sha256": "549411adb970675e713d9c15a4dd6846c20233fe40e217ba6474aeb916a9ffc3",
+   "ops": [
+    [
+     0,
+     0,
+     1900
+    ],
+    [
+     0,
+     1088,
+     17
+    ],
+    [
+     0,
+     1130,
+     9
+    ],
+    [
+     0,
+     1900,
+     324
+    ],
+    "\r\n\r\n// Arx Libertatis 3DS port: overrides the script from data.pak (ADR 0023).\r\n// Lord Inut: the cure (20000 XP) works once; later strange potions do nothing.\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0182/human_base.asl",
+     "sha256": "8f9cf1cb5aed736ce1bd0bc53cd6a83881adb7df52437442ddd6159992690793"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/npc/ratman_base/ratman_base.asl",
+   "kind": "patch",
+   "sha256": "e0613f860ea273874ac7fefa94577af44a9cb6d575a0e62105aa05e0583a64ab",
+   "ops": [
+    [
+     0,
+     0,
+     17
+    ],
+    "arx3ds_rat_script_v1",
+    [
+     0,
+     2499,
+     10
+    ],
+    [
+     0,
+     17,
+     10658
+    ],
+    " IF (",
+    [
+     0,
+     12614,
+     18
+    ],
+    [
+     0,
+     12077,
+     23
+    ],
+    [
+     0,
+     10688,
+     2021
+    ],
+    [
+     1,
+     9224,
+     13
+    ],
+    [
+     0,
+     28509,
+     13
+    ],
+    [
+     1,
+     9071,
+     42
+    ],
+    [
+     0,
+     12707,
+     24585
+    ],
+    "== SELF",
+    [
+     0,
+     8378,
+     23
+    ],
+    [
+     0,
+     11260,
+     12
+    ],
+    [
+     1,
+     10741,
+     14
+    ],
+    "ANA <",
+    [
+     1,
+     11109,
+     15
+    ],
+    [
+     0,
+     16,
+     14
+    ],
+    [
+     0,
+     8374,
+     11
+    ],
+    [
+     0,
+     13267,
+     8
+    ],
+    [
+     0,
+     11722,
+     15
+    ],
+    [
+     0,
+     13105,
+     22
+    ],
+    "0",
+    [
+     0,
+     13415,
+     12
+    ],
+    [
+     0,
+     16718,
+     20
+    ],
+    [
+     0,
+     11372,
+     20
+    ],
+    "F",
+    [
+     1,
+     12228,
+     8
+    ],
+    [
+     0,
+     10771,
+     23
+    ],
+    [
+     0,
+     13517,
+     9
+    ],
+    "f",
+    [
+     0,
+     13415,
+     12
+    ],
+    [
+     0,
+     10865,
+     30
+    ],
+    [
+     0,
+     12998,
+     8
+    ],
+    [
+     0,
+     10900,
+     20
+    ],
+    [
+     0,
+     8697,
+     8
+    ],
+    [
+     0,
+     32384,
+     17
+    ],
+    [
+     0,
+     26151,
+     20
+    ],
+    [
+     0,
+     37279,
+     617
+    ],
+    "\r\nON MANA_EXHAUSTE",
+    [
+     1,
+     7563,
+     11
+    ],
+    [
+     0,
+     12615,
+     17
+    ],
+    [
+     0,
+     29378,
+     16
+    ],
+    [
+     0,
+     11722,
+     105
+    ],
+    [
+     0,
+     13701,
+     10
+    ],
+    [
+     0,
+     11827,
+     58
+    ],
+    [
+     0,
+     19821,
+     32
+    ]
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/npc/ratman_base/ratman_base.asl",
+     "sha256": "6761cfaa09c2fcdac486468b06136fa45545b437e777186d7c0388d6c8b4af5b"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/snake_woman_base/snake_woman_base.asl",
+     "sha256": "feb3a7913fdf5add82dd360b728c52667502d1e2efdf9481cedf6013023499f8"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/npc/ratman_base/ratman_base_0024/ratman_base.asl",
+   "kind": "patch",
+   "sha256": "7c71fd58d65535d834ca7f422848035e1b1041e4e4b7a590226e8bc8a11ba671",
+   "ops": [
+    [
+     0,
+     0,
+     714
+    ],
+    "IF (\u00a7fd_don",
+    [
+     1,
+     36776,
+     16
+    ],
+    "SET \u00a7fd_don",
+    [
+     1,
+     37285,
+     17
+    ],
+    [
+     0,
+     726,
+     236
+    ],
+    "SET \u00a7fd_time",
+    [
+     1,
+     25244,
+     17
+    ],
+    [
+     0,
+     962,
+     174
+    ],
+    [
+     1,
+     7645,
+     15
+    ],
+    [
+     2,
+     2439,
+     11
+    ],
+    [
+     0,
+     46,
+     12
+    ],
+    [
+     1,
+     26601,
+     15
+    ],
+    "IF (\u00a7fd_don",
+    [
+     1,
+     39664,
+     21
+    ],
+    [
+     1,
+     21578,
+     30
+    ],
+    "fd_tim",
+    [
+     1,
+     17634,
+     8
+    ],
+    [
+     1,
+     9715,
+     10
+    ],
+    [
+     1,
+     23482,
+     14
+    ],
+    [
+     0,
+     1064,
+     14
+    ],
+    [
+     0,
+     1122,
+     217
+    ],
+    "\r\n\r\n// Arx Libertatis 3DS port: overrides the",
+    [
+     1,
+     611,
+     9
+    ],
+    [
+     2,
+     24,
+     9
+    ],
+    "rom data.pak (ADR 0022).\r\n// This note is",
+    [
+     1,
+     3547,
+     8
+    ],
+    "end",
+    [
+     1,
+     1837,
+     13
+    ],
+    "engine's workaroun",
+    [
+     3,
+     12262,
+     10
+    ],
+    "missing\r\n// label TEST above (sup",
+    [
+     1,
+     21297,
+     9
+    ],
+    "at a fixed offset) still matches.\r\n// Bug #281: below 75 life the",
+    [
+     3,
+     10375,
+     10
+    ],
+    "turns invulnerable and leaves after\r\n// th",
+    [
+     0,
+     1049,
+     10
+    ],
+    "animation (",
+    [
+     0,
+     1039,
+     12
+    ],
+    "...",
+    [
+     0,
+     1058,
+     17
+    ],
+    "). The -e callback is\r\n// a timer",
+    [
+     1,
+     27154,
+     9
+    ],
+    [
+     1,
+     612,
+     8
+    ],
+    " script, and th",
+    [
+     1,
+     27725,
+     9
+    ],
+    "class kills all",
+    [
+     1,
+     611,
+     9
+    ],
+    "\r\n// timers (",
+    [
+     1,
+     30789,
+     16
+    ],
+    ") whenever it starts a fight, gets a",
+    [
+     1,
+     28774,
+     11
+    ],
+    "or\r\n// flees. If that happene",
+    [
+     1,
+     25339,
+     9
+    ],
+    "the animation,",
+    [
+     0,
+     1063,
+     12
+    ],
+    " never ran and the\r\n//",
+    [
+     1,
+     27726,
+     8
+    ],
+    "stayed invulnerable for good. Now the class's periodic\r\n//",
+    [
+     1,
+     7644,
+     17
+    ],
+    "even",
+    [
+     1,
+     2494,
+     9
+    ],
+    "s",
+    [
+     0,
+     1063,
+     12
+    ],
+    " if it is still pending 5 s later.\r\n"
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/npc/ratman_base/ratman_base_0024/ratman_base.asl",
+     "sha256": "f0fb622216b77c6a9c35ea518d995ca7d5a86c37461c54011157c56c8c4ef6e7"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/snake_woman_base/snake_woman_base.asl",
+     "sha256": "feb3a7913fdf5add82dd360b728c52667502d1e2efdf9481cedf6013023499f8"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/chest_metal/chest_metal.asl",
+     "sha256": "076350be46566bcd27f0fff418a5d0bfc29ca2a8df90e77770441f45da39da0c"
+    },
+    {
+     "source": "graph/obj3d/interactive/player/g.asl",
+     "sha256": "e4115df9bb7b08a7eb63be74c0cac5ad9cb7c40f304da5391eef563b8a31460e"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/npc/troll_base/troll_base_0004/troll_base.asl",
+   "kind": "patch",
+   "sha256": "286e17d94fcc74e9e299949cb54693e2b064da043be234a96d89b3811332b590",
+   "ops": [
+    [
+     0,
+     0,
+     1988
+    ],
+    "SET \u00a7at_camp",
+    [
+     0,
+     1265,
+     10
+    ],
+    [
+     0,
+     3608,
+     13
+    ],
+    "\"",
+    [
+     0,
+     2093,
+     8
+    ],
+    "262\"",
+    [
+     0,
+     1212,
+     38
+    ],
+    [
+     0,
+     1988,
+     253
+    ],
+    [
+     0,
+     3608,
+     13
+    ],
+    "\"",
+    [
+     0,
+     2282,
+     11
+    ],
+    [
+     1,
+     5828,
+     16
+    ],
+    [
+     0,
+     2250,
+     3040
+    ],
+    "\r\n// Keep the guard away from the entrance after permission. Old saves lack the new home marker.",
+    [
+     1,
+     959,
+     20
+    ],
+    "\u00a7totaldea",
+    [
+     0,
+     3473,
+     8
+    ],
+    [
+     0,
+     498,
+     14
+    ],
+    "at_cam",
+    [
+     3,
+     1391,
+     13
+    ],
+    "CAMP_HOM",
+    [
+     0,
+     1135,
+     8
+    ],
+    [
+     1,
+     2834,
+     15
+    ],
+    [
+     1,
+     3459,
+     8
+    ],
+    "CAMP_HOM",
+    [
+     0,
+     1135,
+     8
+    ],
+    [
+     0,
+     19,
+     12
+    ],
+    "!",
+    [
+     0,
+     464,
+     14
+    ],
+    "SET ",
+    [
+     0,
+     3608,
+     13
+    ],
+    "\"",
+    [
+     0,
+     2282,
+     11
+    ],
+    "\"\r\n",
+    [
+     0,
+     1215,
+     34
+    ],
+    [
+     1,
+     234,
+     43
+    ],
+    "079",
+    [
+     1,
+     280,
+     13
+    ],
+    [
+     0,
+     1879,
+     19
+    ],
+    [
+     1,
+     312,
+     25
+    ],
+    " >>CAMP_HOM",
+    [
+     2,
+     822,
+     9
+    ],
+    "at_camp 1",
+    [
+     1,
+     91,
+     8
+    ],
+    [
+     0,
+     3609,
+     12
+    ],
+    "\"",
+    [
+     0,
+     2093,
+     8
+    ],
+    "262\"\r\n",
+    [
+     0,
+     1215,
+     34
+    ],
+    [
+     1,
+     234,
+     43
+    ],
+    "262",
+    [
+     0,
+     32,
+     33
+    ],
+    [
+     0,
+     2093,
+     14
+    ],
+    [
+     0,
+     157,
+     11
+    ]
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/npc/troll_base/troll_base_0004/troll_base.asl",
+     "sha256": "49fbd0789094b1a135ab4086bf3ee0a83c9143004065a99ce7a937235c155052"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/goblin_base/goblin_base_0041/goblin_base.asl",
+     "sha256": "1f5d1835c52cc6e24da6b1c0a37f1f367319508b9acf213a95943653199f9e8e"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/door_dwarves/door_dwarves.asl",
+     "sha256": "b5f8004093bde1f631fd5b902d9badb21a823b9074453060dc5cdbfcb9c1df8a"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/goblin_base/goblin_base_0016/goblin_base.asl",
+     "sha256": "c3b1bdd3b5d23a2836f987f44467d70c7eda3dbbf05299f361c4729e8ff4fd75"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/npc/troll_base/troll_base_0005/troll_base.asl",
+   "kind": "patch",
+   "sha256": "d3193f095de53912c1a82587e89689d37b30457e2bed15f10cb3d879509b90bc",
+   "ops": [
+    [
+     0,
+     0,
+     743
+    ],
+    [
+     1,
+     1194,
+     18
+    ],
+    "MARKER_0263",
+    [
+     0,
+     2317,
+     14
+    ],
+    [
+     0,
+     752,
+     3558
+    ],
+    "\r\n// The idol quest moves this guard away from the passage. Keep his new home on reload,\r\n// including saves in which generic NPC recovery",
+    [
+     0,
+     2363,
+     9
+    ],
+    "returned him",
+    [
+     1,
+     996,
+     8
+    ],
+    "old gate.",
+    [
+     1,
+     6369,
+     21
+    ],
+    "epok",
+    [
+     1,
+     10403,
+     21
+    ],
+    [
+     1,
+     6390,
+     13
+    ],
+    [
+     1,
+     7005,
+     16
+    ],
+    [
+     1,
+     1198,
+     14
+    ],
+    "MARKER_0263\"",
+    [
+     0,
+     1341,
+     34
+    ],
+    [
+     0,
+     894,
+     26
+    ],
+    [
+     0,
+     719,
+     10
+    ],
+    "ARKER",
+    [
+     0,
+     734,
+     8
+    ],
+    [
+     0,
+     26,
+     30
+    ],
+    [
+     0,
+     774,
+     20
+    ],
+    [
+     0,
+     116,
+     11
+    ]
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/npc/troll_base/troll_base_0005/troll_base.asl",
+     "sha256": "14b505693ed9e84ff0362ce673a9b5355f1e4d2905881892fb73e9897a17938b"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/golem/golem.asl",
+     "sha256": "0f2b0017ecf059e173b32ae0e6eb56507de73f763f021e47ba4099721a11ea6a"
+    }
+   ]
+  },
+  {
+   "target": "port/graph/obj3d/interactive/system/marker/marker_0831/marker.asl",
+   "kind": "patch",
+   "sha256": "f7434c3ba0db8186d9ee3fe959f8d36259c6fa314732f0de6b2d7846b051b16f",
+   "ops": [
+    "// Arx Libertatis 3DS port: overrides the insta",
+    [
+     3,
+     21,
+     12
+    ],
+    "rom data.pak (ADR 0020).\r\n// The original also watched zones CHEATA..CHEATD and sent the cheat event to\r\n",
+    [
+     1,
+     437,
+     14
+    ],
+    "after walking through them in turn. That part is removed by the\r\n// project owner's decision; the tavern ambiance logic is kept as it was.",
+    [
+     1,
+     77,
+     17
+    ],
+    [
+     0,
+     42,
+     118
+    ],
+    [
+     0,
+     844,
+     671
+    ]
+   ],
+   "bases": [
+    {
+     "source": "graph/obj3d/interactive/system/marker/marker_0831/marker.asl",
+     "sha256": "f7a3b6c7546e4a9afb436f6143730df276b8fbc31c4a4e305cb40c4c78e39877"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/human_base/human_base_0058/human_base.asl",
+     "sha256": "63d37ccb42ea89c526d024e22629af333c2429714dbdb2a5dd215de476950908"
+    },
+    {
+     "source": "graph/obj3d/interactive/npc/black_thing/black_thing.asl",
+     "sha256": "1241b03f79827c5d7abfbec8312a063dd0efd4a5d03c4c382b8c908a68fb225c"
+    },
+    {
+     "source": "graph/obj3d/interactive/fix_inter/chest_metal/chest_metal.asl",
+     "sha256": "076350be46566bcd27f0fff418a5d0bfc29ca2a8df90e77770441f45da39da0c"
+    }
+   ]
+  },
+  {
+   "target": "port/localisation/xtext_default_901_3ds.ini",
+   "kind": "new",
+   "sha256": "9990c0a92f0aab8c09dec5db9c3edb84f46e33c58f02522f6f2084fdc0e2aaa1"
+  },
+  {
+   "target": "port/localisation/xtext_english_901_3ds.ini",
+   "kind": "new",
+   "sha256": "eaf54b9c2b97a46db8125cffeec11e286deb9f6a0630df632c53aff65aa5b182"
+  },
+  {
+   "target": "port/localisation/xtext_russian_901_3ds.ini",
+   "kind": "new",
+   "sha256": "025f9011d570ef004770cbe29459370345eb7d6339b68a0cba9ea465e24b4bfa"
+  }
+ ],
+ "menu": {
+  "game/graph/levels/menu/fast.fts": "470ba4700ddd336aea64514a64d986e39bd80615ae16eff9c19df91693c24d6d",
+  "graph/levels/menu/level15.dlf": "7db46a0bf8dd24a2d367bf695aa08e7f9212a8993e3d1a610532b2370022c0a7",
+  "graph/levels/menu/level15.llf": "05f6e172e5191a350f1e76f3f3eb3b84a96676f9a2164e997125917f8df059d1",
+  "graph/levels/menu/manifest.json": "1eaf259414c7ca2997c5d526a8dc37dde55b173b737cc359ba9f369e9a29f4d7"
+ },
+ "apparatus_icon_sha256": "a6e551a91c5ca1688b0505c6bcba46a6372814bfd8bd9de2d663721fd51380ac",
+ "inputs": {
+  "graph/levels/level15/level15.dlf": "9972a074571e74eabceb23b0a202c4981a99321ec29c20cf93d0418b18f8b2f2",
+  "graph/levels/level15/level15.llf": "7a1ea4267ef1980f0112c6ce515bcda7a651300f9b596279fab4f26168c56f17",
+  "game/graph/levels/level15/fast.fts": "d4f7b9f46cf20e2400a844509524ab4f15c2778162e674c55d378d33c2818174",
+  "game/graph/obj3d/interactive/fix_inter/apparatus/apparatus.ftl": "870370c4e901cd703eee96adc469d7991a5d3390852fd7cc86d003bbb907bb0c"
+ }
+}

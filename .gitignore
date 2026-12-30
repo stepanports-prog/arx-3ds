@@ -1,0 +1,36 @@
+# Private game data, results and development output
+*.pak
+*.sav
+*.dmp
+*.dlf
+*.llf
+*.fts
+*.ftl
+*.teo
+*.tea
+*.cia
+*.3dsx
+*.elf
+*.cxi
+*.smdh
+*.icn
+*.bnr
+*.log
+*.pyc
+__pycache__/
+.venv/
+.DS_Store
+._*
+.env
+*.key
+*hmackey*
+boot9.bin
+boot11.bin
+dspfirm.cdc
+/build*/
+/publish/
+/scratchpad/
+/arx-3ds-private*/
+/release-tools/runtime/
+/sdcard/
+Nintendo 3DS/

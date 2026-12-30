@@ -1,0 +1,5 @@
+// Generated from VERSION-3DS. Edit that file to change the port release.
+#ifndef ARX_CORE_PORTVERSION_H
+#define ARX_CORE_PORTVERSION_H
+#define ARX_3DS_VERSION "@ARX_3DS_VERSION@"
+#endif

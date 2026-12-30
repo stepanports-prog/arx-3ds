@@ -1,0 +1,286 @@
+# makerom RSF for the Arx Libertatis New 3DS port (arx.cia).
+# Used by make-3ds-packages.sh in two passes (reproducible CXI, fixed content ID 0):
+#   makerom -f cxi -o arx.cxi -elf arx.elf -rsf arx.rsf -icon icon.icn -banner banner.bnr -logo logo.bin -exefslogo -target t
+#   makerom -f cia -o arx.cia -content arx.cxi:0:0 -target t
+# Based on the common homebrew RSF template (Project_CTR makerom docs, devkitPro-era buildtools).
+#
+# Key decisions (details in decisions/0008-cia-packaging.md):
+# - NEW 3DS ONLY. The engine needs far more than the 64 MB application region:
+#   at least ~77 MiB heap + 40 MiB linear heap. SystemModeExt 124MB. 178MB (owner decision 2026-10-20) crashed at start on the retail
+#   New 3DS XL: makerom maps it to "snake dev1", a dev-unit mode, the linear allocation failed. 178MB would give the
+#   application 178 MB on New 3DS: CtrSystem.c (__system_allocateHeaps) then splits ~171 MiB free into
+#   72 MiB linear (textures at full size with mip levels) + ~99 MiB heap; with less memory (a .3dsx from the
+#   Homebrew Launcher, 124 MB mode) it keeps 40 MiB linear + the rest as heap.
+#   On Old 3DS SystemModeExt is ignored and SystemMode applies; even its 80MB/96MB modes
+#   would not fit, so SystemMode stays at the safe 64MB default and the SMDH (icon.icn)
+#   carries the "new3ds" flag. The CIA will not run on Old 3DS / 2DS.
+# - CpuSpeed 804MHz + EnableL2Cache: New 3DS clock and L2 cache from process start.
+#   This only covers the CIA; the .3dsx runs with whatever the launcher set unless the
+#   platform layer calls osSetSpeedupEnable(true) (it does not as of 2026-10-18).
+# - SD access: game data is read from sdmc:/3ds/arx, the debug log is written to sdmc:/,
+#   hence DirectSdmc + DirectSdmcWrite.
+# - UniqueId 0xFA8C3 from the homebrew range 0xF8000-0xFFFFF -> title ID 000400000FA8C300.
+#   Do not change it: a different ID installs as a separate title (separate HOME icon).
+# - Built with -target t (makerom's built-in test keys) and EnableCrypt false:
+#   no retail/commercial keys are needed. Installing the CIA needs a console with
+#   custom firmware (Luma3DS signature patches) and FBI.
+# - Title is truncated to 8 bytes in the exheader ("Arx Libe"); the HOME menu shows the
+#   names from the SMDH (icon.icn), not this field.
+
+BasicInfo:
+  Title                   : "Arx Libertatis"
+  ProductCode             : "CTR-H-ARXL"
+  # make-3ds-packages.sh overrides this with -logo logo.bin (= Homebrew, or $LOGO_BIN). Never None: makerom then
+  # writes no logo at all and the console refuses to launch the title ("The SD card was removed").
+  Logo                    : Homebrew # fallback for manual makerom runs without -logo
+
+RomFs:
+  # No RomFS: game data stays on the SD card (sdmc:/3ds/arx), it is never packaged.
+  #RootPath                : romfs
+
+TitleInfo:
+  Category                : Application
+  UniqueId                : 0xFA8C3
+
+Option:
+  UseOnSD                 : true  # install to SD
+  FreeProductCode         : true  # allow a non-retail ProductCode
+  MediaFootPadding        : false
+  EnableCrypt             : false # no NCCH/CIA encryption -> no keys needed
+  EnableCompress          : true  # BLZ-compress exefs:/.code
+
+AccessControlInfo:
+  CoreVersion                   : 2
+
+  # Exheader format version
+  DescVersion                   : 2
+
+  # Minimum kernel version (2.33 = firmware 4.5.0; New 3DS ships with a newer one anyway)
+  ReleaseKernelMajor            : "02"
+  ReleaseKernelMinor            : "33"
+
+  # No ExtData, no system save data: saves and config live on the SD card
+  UseExtSaveData                : false
+
+  # SD read/write and installed title content reads for automatic DSP extraction.
+  # No NAND write access is requested.
+  FileSystemAccess:
+   - CategorySystemApplication
+   - DirectSdmc
+   - DirectSdmcWrite
+
+  # Process settings
+  MemoryType                    : Application # Application/System/Base
+  SystemMode                    : 64MB        # Old 3DS mode; irrelevant on New 3DS (see SystemModeExt)
+  IdealProcessor                : 0
+  AffinityMask                  : 1
+  Priority                      : 16          # +32 for applications -> 0x30
+  MaxCpu                        : 0x9E        # default
+  HandleTableSize               : 0x200
+  DisableDebug                  : false
+  EnableForceDebug              : false
+  CanWriteSharedPage            : true
+  CanUsePrivilegedPriority      : false
+  CanUseNonAlphabetAndNumber    : true
+  PermitMainFunctionArgument    : true
+  CanShareDeviceMemory          : true
+  RunnableOnSleep               : false
+  SpecialMemoryArrange          : true
+
+  # New 3DS process settings (the reason this CIA is New 3DS only)
+  SystemModeExt                 : 124MB  # Legacy/124MB/178MB; 178MB ("snake dev1") crashed at start on the retail New 3DS XL (20.10), see the top
+  CpuSpeed                      : 804MHz # 268MHz/804MHz
+  EnableL2Cache                 : true
+  CanAccessCore2                : true
+
+  # Virtual address mappings
+  IORegisterMapping:
+   - 1ff00000-1ff7ffff   # DSP memory
+  MemoryMapping:
+   - 1f000000-1f5fffff:r # VRAM
+
+  # Accessible SVCs, <Name>:<ID> (full list of the common homebrew template)
+  SystemCallAccess:
+    ControlMemory: 1
+    QueryMemory: 2
+    ExitProcess: 3
+    GetProcessAffinityMask: 4
+    SetProcessAffinityMask: 5
+    GetProcessIdealProcessor: 6
+    SetProcessIdealProcessor: 7
+    CreateThread: 8
+    ExitThread: 9
+    SleepThread: 10
+    GetThreadPriority: 11
+    SetThreadPriority: 12
+    GetThreadAffinityMask: 13
+    SetThreadAffinityMask: 14
+    GetThreadIdealProcessor: 15
+    SetThreadIdealProcessor: 16
+    GetCurrentProcessorNumber: 17
+    Run: 18
+    CreateMutex: 19
+    ReleaseMutex: 20
+    CreateSemaphore: 21
+    ReleaseSemaphore: 22
+    CreateEvent: 23
+    SignalEvent: 24
+    ClearEvent: 25
+    CreateTimer: 26
+    SetTimer: 27
+    CancelTimer: 28
+    ClearTimer: 29
+    CreateMemoryBlock: 30
+    MapMemoryBlock: 31
+    UnmapMemoryBlock: 32
+    CreateAddressArbiter: 33
+    ArbitrateAddress: 34
+    CloseHandle: 35
+    WaitSynchronization1: 36
+    WaitSynchronizationN: 37
+    SignalAndWait: 38
+    DuplicateHandle: 39
+    GetSystemTick: 40
+    GetHandleInfo: 41
+    GetSystemInfo: 42
+    GetProcessInfo: 43
+    GetThreadInfo: 44
+    ConnectToPort: 45
+    SendSyncRequest1: 46
+    SendSyncRequest2: 47
+    SendSyncRequest3: 48
+    SendSyncRequest4: 49
+    SendSyncRequest: 50
+    OpenProcess: 51
+    OpenThread: 52
+    GetProcessId: 53
+    GetProcessIdOfThread: 54
+    GetThreadId: 55
+    GetResourceLimit: 56
+    GetResourceLimitLimitValues: 57
+    GetResourceLimitCurrentValues: 58
+    GetThreadContext: 59
+    Break: 60
+    OutputDebugString: 61
+    ControlPerformanceCounter: 62
+    CreatePort: 71
+    CreateSessionToPort: 72
+    CreateSession: 73
+    AcceptSession: 74
+    ReplyAndReceive1: 75
+    ReplyAndReceive2: 76
+    ReplyAndReceive3: 77
+    ReplyAndReceive4: 78
+    ReplyAndReceive: 79
+    BindInterrupt: 80
+    UnbindInterrupt: 81
+    InvalidateProcessDataCache: 82
+    StoreProcessDataCache: 83
+    FlushProcessDataCache: 84
+    StartInterProcessDma: 85
+    StopDma: 86
+    GetDmaState: 87
+    RestartDma: 88
+    DebugActiveProcess: 96
+    BreakDebugProcess: 97
+    TerminateDebugProcess: 98
+    GetProcessDebugEvent: 99
+    ContinueDebugEvent: 100
+    GetProcessList: 101
+    GetThreadList: 102
+    GetDebugThreadContext: 103
+    SetDebugThreadContext: 104
+    QueryDebugProcessMemory: 105
+    ReadProcessMemory: 106
+    WriteProcessMemory: 107
+    SetHardwareBreakPoint: 108
+    GetDebugThreadParam: 109
+    ControlProcessMemory: 112
+    MapProcessMemory: 113
+    UnmapProcessMemory: 114
+    CreateCodeSet: 115
+    CreateProcess: 117
+    TerminateProcess: 118
+    SetProcessResourceLimits: 119
+    CreateResourceLimit: 120
+    SetResourceLimitValues: 121
+    AddCodeSegment: 122
+    Backdoor: 123
+    KernelSetState: 124
+    QueryProcessMemory: 125
+
+  # Service list (max 34). The common homebrew template set; the engine uses today:
+  # APT:U, fs:USER, gsp::Gpu, hid:USER, ir:rst (C-Stick/ZL/ZR), dsp::DSP (ndsp audio via
+  # openal-soft-ctr, decision 0007; needs sdmc:/3ds/dspfirm.cdc on hardware).
+  # Kept for likely needs: cfg:u (system language), ptm:u (battery), soc:U (3dslink log).
+  ServiceAccessControl:
+   - APT:U
+   - ac:u
+   - am:net
+   - boss:U
+   - cam:u
+   - cecd:u
+   - cfg:nor
+   - cfg:u
+   - csnd:SND
+   - dsp::DSP
+   - frd:u
+   - fs:USER
+   - gsp::Gpu
+   - gsp::Lcd
+   - hid:USER
+   - http:C
+   - ir:rst
+   - ir:u
+   - ir:USER
+   - mic:u
+   - ndm:u
+   - news:s
+   - nwm::EXT
+   - nwm::UDS
+   - ptm:sysm
+   - ptm:u
+   - pxi:dev
+   - soc:U
+   - ssl:C
+   - y2r:u
+
+SystemControlInfo:
+  SaveDataSize: 0KB # no system save data, saves go to the SD card
+  RemasterVersion: 0
+  # Initial stack only: libctru carves the real main-thread stack from the heap
+  # (__stacksize__ = 512 KiB in CtrSystem.c), same as in the .3dsx.
+  StackSize: 0x40000
+
+  # Modules that provide the services above, <module name>:<module title ID> (max 48)
+  Dependency:
+    ac: 0x0004013000002402
+    am: 0x0004013000001502
+    boss: 0x0004013000003402
+    camera: 0x0004013000001602
+    cecd: 0x0004013000002602
+    cfg: 0x0004013000001702
+    codec: 0x0004013000001802
+    csnd: 0x0004013000002702
+    dlp: 0x0004013000002802
+    dsp: 0x0004013000001a02
+    friends: 0x0004013000003202
+    gpio: 0x0004013000001b02
+    gsp: 0x0004013000001c02
+    hid: 0x0004013000001d02
+    http: 0x0004013000002902
+    i2c: 0x0004013000001e02
+    ir: 0x0004013000003302
+    mcu: 0x0004013000001f02
+    mic: 0x0004013000002002
+    ndm: 0x0004013000002b02
+    news: 0x0004013000003502
+    nim: 0x0004013000002c02
+    nwm: 0x0004013000002d02
+    pdn: 0x0004013000002102
+    ps: 0x0004013000003102
+    ptm: 0x0004013000002202
+    ro: 0x0004013000003702
+    socket: 0x0004013000002e02
+    spi: 0x0004013000002302
+    ssl: 0x0004013000002f02

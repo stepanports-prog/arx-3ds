@@ -1,0 +1,9 @@
+# Addresses that may appear in published files: authors named by the upstream sources of
+# Arx Libertatis, OpenAL Soft and bundled headers in their own files.
+billg@media.mit.edu
+chris.kcat@gmail.com
+kdm@media.mit.edu
+konstantinos.natsakis@gmail.com
+laurent.gom@gmail.com
+madler@alumni.caltech.edu
+slouken@libsdl.org

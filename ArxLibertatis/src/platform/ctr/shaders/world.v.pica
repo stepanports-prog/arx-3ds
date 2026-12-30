@@ -1,0 +1,39 @@
+; World vertex shader for the 3DS renderer: positions are transformed by a 4x4 matrix
+; (view, projection, screen mapping and the screen tilt folded together by the CPU).
+; The vertices are read in place from the engine's vertex buffers (SMY_VERTEX, SMY_VERTEX3): v0 = position (x, y, z,
+; w set to 1 here), v1 = colour as bytes 0..255 (the vertex loader does not normalize them), v2 = texture coordinates.
+;
+; Stereo 3D of the top screen (decisions/0010-stereo-3d.md), same shift as textured.v.pica, added to y
+; because the render targets are rotated (y = -screen x):
+;   y += stereo.x + stereo.y * w
+.fvec mvp[4]
+.fvec stereo
+.constf consts(1.0, 0.00392156862, 0.0, 0.0)
+.alias ones consts.xxxx
+.alias rgba8_to_float consts.yyyy
+
+.out outpos position
+.out outclr color
+.out outtc0 texcoord0
+
+.alias inpos v0
+.alias inclr v1
+.alias intc v2
+
+.entry main
+.proc main
+	mov r0.xyz, inpos
+	mov r0.w, ones
+	dp4 r1.x, mvp[0], r0
+	dp4 r1.y, mvp[1], r0
+	dp4 r1.z, mvp[2], r0
+	dp4 r1.w, mvp[3], r0
+	; Affine camera translation: clipping must interpolate the same shift on every triangle.
+	mov r2.x, stereo.x
+	mad r2.x, r1.w, stereo.y, r2.x
+	add r1.y, r1.y, r2.x
+	mov outpos, r1
+	mul outclr, rgba8_to_float, inclr
+	mov outtc0, intc
+	end
+.end
