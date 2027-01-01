@@ -4,7 +4,7 @@ An unofficial port of **Arx Libertatis**, the engine for Arx Fatalis.
 **Ported and maintained by Stepan Orlov.** The port is under development.
 
 This repository holds the source code of the port and of the **Arx 3DS Builder** app that
-prepares the game for the console. Ready-made apps are on Boosty (see [Download](#download)).
+prepares the game for the console. Ready-made apps are in the releases of this repository and on Boosty (see [Download](#download)).
 The project was written with an AI coding assistant (see [How AI was used](#how-ai-was-used)).
 **Game files are not included.** You need your own installed full PC copy of Arx Fatalis 1.21.
 The only exception is the artwork of the package itself: the icon, the banner and its

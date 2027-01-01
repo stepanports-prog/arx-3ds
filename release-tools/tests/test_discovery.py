@@ -32,6 +32,17 @@ class DiscoveryTests(unittest.TestCase):
             with patch('discovery.Path.home',return_value=home):found=find_games()
             self.assertIn((custom/'steamapps/common/Arx Fatalis/data').resolve(),found)
 
+    def test_steam_library_with_a_non_ascii_name(self):
+        # Steam writes the file in UTF-8 whatever the system code page is.
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);home=root/'home';steam=home/'.local/share/Steam/steamapps'
+            steam.mkdir(parents=True)
+            custom=root/'Игры Jeux'
+            make_game(custom/'steamapps/common/Arx Fatalis/data')
+            (steam/'libraryfolders.vdf').write_text('"libraryfolders" { "1" { "path" "'+str(custom).replace('\\','\\\\')+'" } }',encoding='utf-8')
+            with patch('discovery.Path.home',return_value=home):found=find_games()
+            self.assertIn((custom/'steamapps/common/Arx Fatalis/data').resolve(),found)
+
     def test_explicit_portable_copy(self):
         with tempfile.TemporaryDirectory() as d:
             root=Path(d);make_game(root/'portable/data')

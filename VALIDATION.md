@@ -1,4 +1,39 @@
-# Local validation — 25 December 2026, port version 0.3.73
+# Local validation
+
+## 0.3.74 — 1 January 2027
+
+0.3.74 changes only the builder: on Windows it refused every game with "Menu checksum
+mismatch … manifest.json", because one generated text file was written with Windows line
+ends. The game code is that of 0.3.73; the engine was rebuilt only for the version number.
+
+Executed, all on one macOS arm64 computer:
+
+- **Unit tests:** 96 tests in `release-tools/tests` pass in the working tree, two of them
+  new (the bytes of the menu manifest, a Steam library folder with a non-ASCII name).
+- **The error, reproduced:** the 0.3.73 installer was run on macOS with Python's text
+  files made to behave as on Windows (CRLF when writing, cp1252 when no encoding is
+  given). It stops with exactly that error. 0.3.74 under the same conditions finishes, and
+  the files it prepares for the SD card equal those of an ordinary macOS run byte for
+  byte, except `BUILD-INFO.txt` (line ends and time).
+- **Builder, full run:** `setup_game.py` with the included engine on the same game copy
+  as for 0.3.73; `BUILD-INFO.txt` records 0.3.74.
+- **Engine:** rebuilt with `build_source.py` in the existing build folder.
+- **Export and standalone macOS app:** `export_project.py` and `build_app.py` finished
+  with their own checks.
+- **Code review for Windows:** the data check, data preparation, packaging and SD card
+  code was read for other places that depend on line ends, the default encoding, path
+  separators, letter case or directory order; no other place that changes a checksum was
+  found.
+
+Not executed:
+
+- **Windows itself.** Neither the fix nor the app has been run on a real Windows; the
+  Windows app is built and start-checked on a GitHub-hosted runner as before.
+- **The 0.3.74 engine** has not been started in the emulator or on a console.
+- Possible on Windows and not tested: a read-only file on the card when updating, a card
+  reader that reports a fixed disk, output folders with very long paths.
+
+## 0.3.73 — 25 December 2026
 
 Everything below was run on one macOS arm64 computer. Sections are split into what
 was executed for 0.3.73, what was checked only for 0.3.72, and what was not executed.
