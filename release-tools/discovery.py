@@ -34,7 +34,7 @@ def find_games(extra=()):
         except (ImportError,OSError):pass
     for library in list(steam):
         try:
-            vdf=(library/'steamapps/libraryfolders.vdf').read_text(errors='replace')
+            vdf=(library/'steamapps/libraryfolders.vdf').read_text(encoding='utf-8',errors='replace')
             for value in re.findall(r'"path"\s*"([^"]+)"',vdf):
                 steam.append(Path(value.replace('\\\\','\\')))
         except OSError:pass

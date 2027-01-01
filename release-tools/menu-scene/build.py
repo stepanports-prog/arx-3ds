@@ -123,8 +123,13 @@ def extract(source, output, radius):
                     polygons=kept, original_polygons=np, textures=len(selected),
                     original_textures=nt, lights=len(lights), entities=len(chosen),
                     scene_bytes=len(unique)+len(scene))
-    (target / 'manifest.json').write_text(json.dumps(manifest, indent=2)+'\n')
+    write_manifest(target / 'manifest.json', manifest)
     print(json.dumps(manifest, indent=2))
+
+
+def write_manifest(path, manifest):
+    # Bytes, not text: Windows would write CRLF and the file would fail its checksum.
+    path.write_bytes((json.dumps(manifest, indent=2)+'\n').encode('ascii'))
 
 
 if __name__ == '__main__':

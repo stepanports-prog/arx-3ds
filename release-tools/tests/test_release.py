@@ -1,4 +1,5 @@
 import contextlib
+import importlib.util
 import io
 import json
 from pathlib import Path
@@ -136,6 +137,27 @@ class DeltaTests(unittest.TestCase):
                                'portable_apparatus.asl'], 'patch')
         self.assertEqual({name for name, kind in kinds.items() if kind == 'new'},
                          make_recipes.AUTHORED)
+
+
+class MenuSceneTests(Temporary):
+    # The recorded numbers of the menu scene cut from the 1.21 level; no game content.
+    MANIFEST = dict(source_level=15, actors=['goblin_base_0061', 'goblin_base_0062'],
+                    center=(5001.0, 923.41796875, 7127.0), crop_radius=2400.0, polygons=15957,
+                    original_polygons=44616, textures=117, original_textures=154, lights=128,
+                    entities=32, scene_bytes=3108460)
+
+    def test_the_manifest_has_the_same_bytes_on_every_system(self):
+        spec = importlib.util.spec_from_file_location('menu_scene',
+                                                      HERE / 'menu-scene' / 'build.py')
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        module.write_manifest(self.root / 'manifest.json', self.MANIFEST)
+        data = (self.root / 'manifest.json').read_bytes()
+        self.assertNotIn(b'\r', data)
+        # Windows used to write CRLF here, and the builder then refused every game.
+        recipe = json.loads((HERE / 'recipes.json').read_text())
+        self.assertEqual(game_data.digest(data),
+                         recipe['menu']['graph/levels/menu/manifest.json'])
 
 
 class ExportTests(Temporary):
